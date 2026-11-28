@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 106: prospective SIDE comparison
+
+**Occasion** SIDE work reopened the historical delivery as a research baseline.
+
+**Goal** Define a paired comparison on identifiable pages.
+
+**Course** Checked the source PDFs and archived page XML, separated diagnostic cases from proposed evaluation pages and documented the protocol in [verification.md](verification.md#prospective-paired-comparison-for-side).
+
+**Status** The design was recorded against baseline e4ab0c74. Exposure screening and scholarly reference creation remain open.
+
+**Next steps**
+
+1. Seal the inputs and screen the candidate documents.
+2. Obtain independent reference annotations before comparing configurations.
+
 ### 2026-08-26 Session 105: entity provenance recast as activity roles, AI-agent phase made executable (E131)
 
 **Occasion** The operator rejected ordinal certainty labels for entity annotations and asked for the third workflow phase, in which an AI agent inspects the available evidence, annotates TEI and invokes validation or an independent language-model judgment.
@@ -162,29 +177,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 2. Lexicon shape audit as the next plan item.
 3. The two remaining adjudicated misses ("avant J.-C." as a date formula, short title "Populaire") are operator questions, not rule gaps.
 
-### 2026-08-21 Session 101: schema hardening for the entity attributes (E127)
-
-**Occasion** The operator asked how the quality of the entity annotation and its formal cleanliness in the TEI can be established, and whether the schema should be tightened first.
-
-**Goal** The GND pattern on `@ref` is a format constraint on all four name-bearing elements, the gates stay green, and the open plan item "schema hardening" is closed.
-
-**Course** Assessment first: the measured quality (precision 0.952 on the 2026-08-12 draw, coverage 0.552) describes an older mark population, the formal side was held only by the ref-invariant test over the mirror. Usage checked before the change: `bibl@ref` in the ZBZ guideline and 53 times in the references against 2 `@corresp`, `rs` and `placeName` unused everywhere, two references (290, 1520) with bare GND numbers, both already invalid for other reasons. Guard test written, then `bibl` and `rs` narrowed in `data/schema/zbz_hersch.rng`. Verified: schema gate and neighbouring suites 393 passed, 285/285 `tei_final`, 285/285 whole-document previews with 393 `bibl` marks, references unchanged at 17 of 25 valid. Register, plan, mapping and verification updated.
-
-**Decisions**
-- E127: `bibl` and `rs` take `@ref` only in the GND pattern, keeping `@key`, `@corresp` and the naming attributes; a pure narrowing, so the delivery stays valid under the ZBZ template. Rejected: dropping `att.canonical` from `bibl`, and leaving the constraint to the mirror test alone.
-
-**Status** Schema hardened and gated; documentation in this commit; the entity quality question stays with the population redraw, which waits on the operator's re-freeze decision.
-
-**Next steps**
-1. Re-freeze decision on the 2026-08-13 draw, then adjudicate a fresh draw over the current population including the E119 stratum and remeasure recall.
-2. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
-
-## Compact Archive (Sessions 1 to 100)
+## Compact Archive (Sessions 1 to 101)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### August 2026: GND entity layer
+
+- Session 101, 2026-08-21. Hardened entity attributes (E127).
 
 | # | Date | Topic |
 |---|---|---|
@@ -333,15 +333,32 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 100
+## Archive: full entries of sessions 69 to 101
 
-The full entries of sessions 69 to 100, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 101, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-08-21 Session 101: schema hardening for the entity attributes (E127)
+
+**Occasion** The operator asked how the quality of the entity annotation and its formal cleanliness in the TEI can be established, and whether the schema should be tightened first.
+
+**Goal** The GND pattern on `@ref` is a format constraint on all four name-bearing elements, the gates stay green, and the open plan item "schema hardening" is closed.
+
+**Course** Assessment first: the measured quality (precision 0.952 on the 2026-08-12 draw, coverage 0.552) describes an older mark population, the formal side was held only by the ref-invariant test over the mirror. Usage checked before the change: `bibl@ref` in the ZBZ guideline and 53 times in the references against 2 `@corresp`, `rs` and `placeName` unused everywhere, two references (290, 1520) with bare GND numbers, both already invalid for other reasons. Guard test written, then `bibl` and `rs` narrowed in `data/schema/zbz_hersch.rng`. Verified: schema gate and neighbouring suites 393 passed, 285/285 `tei_final`, 285/285 whole-document previews with 393 `bibl` marks, references unchanged at 17 of 25 valid. Register, plan, mapping and verification updated.
+
+**Decisions**
+- E127: `bibl` and `rs` take `@ref` only in the GND pattern, keeping `@key`, `@corresp` and the naming attributes; a pure narrowing, so the delivery stays valid under the ZBZ template. Rejected: dropping `att.canonical` from `bibl`, and leaving the constraint to the mirror test alone.
+
+**Status** Schema hardened and gated; documentation in this commit; the entity quality question stays with the population redraw, which waits on the operator's re-freeze decision.
+
+**Next steps**
+1. Re-freeze decision on the 2026-08-13 draw, then adjudicate a fresh draw over the current population including the E119 stratum and remeasure recall.
+2. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
 
 ### 2026-08-21 Session 100: facsimiles online from a separate image repository (E126)
 

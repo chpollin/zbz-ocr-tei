@@ -1266,3 +1266,9 @@ again.
 - [specification.md](specification.md): the requirements and the gates the plan anchors to
 - [verification.md](verification.md): the verification chain behind the measured claims
 - [project.md](project.md), integration section: the delivery contracts with ZBZ, Transkribus and teiCrafter
+
+## Proposed research iteration for SIDE
+
+The completed ZBZ commission remains the historical baseline. The next independent research iteration targets 0.1.0 as the first explicitly numbered project iteration, subject to the release checks. No release or scholarly acceptance has been established by this plan. [Paired comparison and page selection](verification.md#prospective-paired-comparison-for-side) defines the protocol.
+
+The corpus operator freezes inputs and audits exposure. The pipeline operator runs matched configurations on copies after the reference is sealed. An independent evaluation operator controls the scoring implementation and checks joins, omissions and ordering with deliberate failures. Editorial reference decisions belong to a qualified reader. The SIDE author integrates only inspected evidence. Move to corpus-wide processing after the paired pilot can reproduce its numbers from the manifest.
