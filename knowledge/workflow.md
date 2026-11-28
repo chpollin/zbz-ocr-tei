@@ -511,6 +511,10 @@ by page, element and target. An identical retry returns the existing receipt.
 A different return to the same document slot is a conflict and requires separate
 operator handling.
 
+For a correction based on a delivered TEI, pass `--baseline delivery` with that exact file's SHA-256. The staging path includes the delivery identifier and baseline hash. The return checks newly introduced `@change`, `@who` and other local revision pointers and preserves existing identified events. An evidence JSON named by a revision event travels alongside the staged XML under its original name. Supply each file with `--evidence PATH`. When the evidence is named `receipt.json`, the staging receipt is stored as `staging-receipt.json`.
+
+For batch returns, run `python -m scripts.tei.tei_editor_return --manifest PATH`. Each item in the manifest's `returns` list gives `doc_id`, `working_copy`, `source_sha256` and `purpose`, with optional `baseline` and `evidence` paths. Relative paths start at the manifest directory. The JSON output records every staged, reused or blocked case. A blocked case produces a nonzero exit after the remaining entries have been checked. See [corpus rollout verification](verification.md#corpus-rollout-verification) for the coverage and case checks.
+
 The receipt records the editorial status as `not-assessed`. The return stream
 leaves the entity preview, delivered TEI, stream manifest and publication mirror
 untouched. Applying a returned file to delivery and determining a review status

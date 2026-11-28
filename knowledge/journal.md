@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 112: audit the corpus and stage correction batches
+
+**Occasion** The operator commissioned a corpus-scale quality audit and provenance-preserving returns.
+
+**Goal** Give each source scan a technical audit row and preserve correction evidence through staging.
+
+**Course** Joined the strict delivery audit with the source catalogue and physical PDF pages. Reused the reading-order and blank-text diagnostics and selected control scans by layout type. Exercised the batch return on actual Hersch document inputs and tested blocked cases and retries. See [corpus rollout verification](verification.md#corpus-rollout-verification).
+
+**Status** The audit reconciled 286 local PDFs with 4,152 physical scans. It found 285 schema-valid deliveries and one missing delivery. The return stages candidates and their linked evidence in an isolated output slot.
+
+**Next steps**
+
+1. Record the independent image readings for flagged cases and controls before comparing configurations.
+2. Adjudicate disputed proposals and keep their release decisions separate from the technical receipts.
+
 ### 2026-11-28 Session 111: distill scan-linked correction evidence
 
 **Occasion** The corpus audit and image-assisted OCR pilot produced distinct forms of evidence for the next Hersch iteration and the SIDE article.
@@ -143,27 +158,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Confirm the transcription scope and layout reference on the frozen scans.
 2. Compare the candidate configurations against the sealed reference.
 
-### 2026-11-28 Session 107: freeze the SIDE comparison pages
-
-**Occasion** The operator commissioned the page freeze and first-reading preparation.
-
-**Goal** Fix the paired inputs and expose the editorial decisions at the facsimile.
-
-**Course** Screening and facsimile readers checked the proposed pages. Known exposure moved several pages to calibration. Local snapshots were verified against [the two manifests](verification.md#frozen-side-page-sets-28-november-2026).
-
-**Status** Inputs and editable first-reading sheets were prepared. Expert judgements and new processing remain open.
-
-**Next steps**
-
-1. Resolve scope and register questions in the first-reading sheets.
-2. Independently check and seal the completed reference before comparing pipeline outputs.
-
-## Compact Archive (Sessions 1 to 106)
+## Compact Archive (Sessions 1 to 107)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 107, 2026-11-28. Froze paired and calibration scans and prepared the independently screened first-reading sheets.
 
 - Session 106, 2026-11-28. Designed the prospective SIDE comparison against baseline e4ab0c74 and separated known diagnostic cases from candidate evaluation pages.
 
@@ -326,15 +328,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 106
+## Archive: full entries of sessions 69 to 107
 
-The full entries of sessions 69 to 106, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 107, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 107: freeze the SIDE comparison pages
+
+**Occasion** The operator commissioned the page freeze and first-reading preparation.
+
+**Goal** Fix the paired inputs and expose the editorial decisions at the facsimile.
+
+**Course** Screening and facsimile readers checked the proposed pages. Known exposure moved several pages to calibration. Local snapshots were verified against [the two manifests](verification.md#frozen-side-page-sets-28-november-2026).
+
+**Status** Inputs and editable first-reading sheets were prepared. Expert judgements and new processing remain open.
+
+**Next steps**
+
+1. Resolve scope and register questions in the first-reading sheets.
+2. Independently check and seal the completed reference before comparing pipeline outputs.
 
 ### 2026-11-28 Session 106: prospective SIDE comparison
 
