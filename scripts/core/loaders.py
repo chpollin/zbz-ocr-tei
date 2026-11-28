@@ -7,6 +7,7 @@ Wird importiert von: tei_generator, tei_unified u.a.
 """
 
 import json
+import logging
 import re
 
 from scripts.config import (
@@ -34,29 +35,42 @@ OCR_SOURCES: list[tuple] = [
     (LLM_CORRECTED_C_DIR, "llm-c"),
     (MISTRAL_RESULTS_DIR, "mistral"),
 ]
-_OCR_DIRS = [d for d, _ in OCR_SOURCES]
+_CORRECTION_SOURCES = frozenset({"gemini-a", "gemini-b", "llm-c"})
+_OCR_ENVELOPE = re.compile(r"^[ \t]*</?ocr_text>[ \t]*$", re.IGNORECASE | re.MULTILINE)
+_REFUSAL = re.compile(
+    r"\bkann ich (?:ihn|diesen text|den text) nicht\b[^.\n]*\bbearbeiten\b",
+    re.IGNORECASE,
+)
+_LOG = logging.getLogger(__name__)
 
 
-def load_ocr_text(doc_id: str, page: int) -> str | None:
-    """Laedt OCR-Text: kuratiert > Gemini B > Gemini A > LLM C > Mistral."""
-    for base_dir in _OCR_DIRS:
-        path = base_dir / page_md_name(doc_id, page)
-        if path.exists():
-            return path.read_text(encoding="utf-8")
+def _correction_rejection(text: str) -> str | None:
+    """Identify model protocol output that cannot be used as a transcription."""
+    normalized = text.lstrip("\ufeff \r\n\t")
+    if _OCR_ENVELOPE.search(normalized):
+        return "ocr_text envelope"
+    if normalized.casefold().startswith("ich muss sie korrigieren:") and _REFUSAL.search(normalized):
+        return "correction refusal"
     return None
 
 
-def load_ocr_text_with_source(doc_id: str, page: int) -> tuple:
-    """Wie load_ocr_text, gibt zusaetzlich das Quell-Label zurueck.
+def load_ocr_text(doc_id: str, page: int) -> str | None:
+    """Load the selected OCR text."""
+    text, _ = load_ocr_text_with_source(doc_id, page)
+    return text
 
-    Returns: (text, source_label) oder (None, None). Nutzt dieselbe kanonische
-    Reihenfolge wie load_ocr_text (OCR_SOURCES, kuratiert zuerst) -- so kann der
-    PAGE-XML-Generator die Provenienz angeben, ohne die Kette zu duplizieren.
-    """
+
+def load_ocr_text_with_source(doc_id: str, page: int) -> tuple[str | None, str | None]:
+    """Select the first usable source and return its text and label."""
     for base_dir, label in OCR_SOURCES:
         path = base_dir / page_md_name(doc_id, page)
-        if path.exists():
-            return path.read_text(encoding="utf-8"), label
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        if label in _CORRECTION_SOURCES and (reason := _correction_rejection(text)):
+            _LOG.warning("Skipping OCR correction %s (%s): %s", path.name, label, reason)
+            continue
+        return text, label
     return None, None
 
 
@@ -69,7 +83,7 @@ def split_paragraphs(ocr_text: str) -> list[str]:
 def discover_pages(doc_id: str) -> list[int]:
     """Findet alle verfuegbaren Seiten (aus OCR-Dateien)."""
     pages = set()
-    for base_dir in _OCR_DIRS:
+    for base_dir, _ in OCR_SOURCES:
         if base_dir.exists():
             for f in base_dir.glob(f"{doc_id}_p*.md"):
                 match = re.search(r'_p(\d+)\.md$', f.name)
@@ -81,7 +95,7 @@ def discover_pages(doc_id: str) -> list[int]:
 def discover_documents() -> list[str]:
     """Findet alle Dokumente mit OCR-Daten."""
     doc_ids = set()
-    for base_dir in _OCR_DIRS:
+    for base_dir, _ in OCR_SOURCES:
         if base_dir.exists():
             for f in base_dir.glob("*_p*.md"):
                 match = re.match(r'(\d+)_p\d+\.md$', f.name)

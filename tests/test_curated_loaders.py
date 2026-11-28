@@ -32,7 +32,7 @@ def ocr_dirs(tmp_path, monkeypatch):
     mistral = tmp_path / "mistral_results"
     curated.mkdir()
     mistral.mkdir()
-    monkeypatch.setattr(loaders, "_OCR_DIRS", [curated, mistral])
+    monkeypatch.setattr(loaders, "OCR_SOURCES", [(curated, "curated"), (mistral, "mistral")])
     return curated, mistral
 
 
@@ -184,3 +184,40 @@ def test_discover_layout_pages_from_layout_json_only(layout_dir):
 
 def test_discover_layout_pages_missing_doc_returns_empty(layout_dir):
     assert loaders.discover_layout_pages("999") == []
+
+
+@pytest.mark.parametrize(
+    ("response", "reason"),
+    [
+        ("Dokument: 1060\n<ocr_text>\nText\n</ocr_text>\n", "ocr_text envelope"),
+        (
+            "Ich muss Sie korrigieren: Dieser Text ist auf Deutsch.\n"
+            "Da die Aufgabe anders lautet, kann ich ihn nicht nach den Regeln bearbeiten.",
+            "correction refusal",
+        ),
+    ],
+)
+def test_non_transcription_model_output_falls_back_in_both_loaders(
+    tmp_path, monkeypatch, caplog, response, reason
+):
+    corrected, base = tmp_path / "corrected", tmp_path / "base"
+    monkeypatch.setattr(loaders, "OCR_SOURCES", [(corrected, "llm-c"), (base, "mistral")])
+    name = "1060_p7.md"
+    _write(corrected / name, response)
+    _write(base / name, "Die Begriffe wieder auf ihren Platz zu verweisen.")
+
+    accepted = "Die Begriffe wieder auf ihren Platz zu verweisen."
+    assert loaders.load_ocr_text_with_source("1060", 7) == (accepted, "mistral")
+    assert loaders.load_ocr_text("1060", 7) == accepted
+    assert reason in caplog.text
+    assert (corrected / name).read_text(encoding="utf-8") == response
+
+
+def test_literal_control_words_in_curated_ocr_are_preserved(tmp_path, monkeypatch):
+    curated = tmp_path / "curated"
+    monkeypatch.setattr(loaders, "OCR_SOURCES", [(curated, "curated")])
+    _write(curated / "1060_p7.md", "<ocr_text>\nLiterally transcribed markup.\n")
+    assert loaders.load_ocr_text_with_source("1060", 7) == (
+        "<ocr_text>\nLiterally transcribed markup.\n",
+        "curated",
+    )

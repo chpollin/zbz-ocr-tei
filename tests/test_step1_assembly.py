@@ -55,7 +55,7 @@ def corpus(tmp_path, monkeypatch):
     doc_layout.mkdir(parents=True)
     ocr_dir.mkdir()
 
-    monkeypatch.setattr(loaders, "_OCR_DIRS", [ocr_dir])
+    monkeypatch.setattr(loaders, "OCR_SOURCES", [(ocr_dir, "mistral")])
     monkeypatch.setattr(loaders, "LAYOUT_DIR", layout_dir)
     # process_page_step1 caches the interpolated printed page numbers per doc_id.
     monkeypatch.setattr(tei_step1, "_INTERP_CACHE", {})
