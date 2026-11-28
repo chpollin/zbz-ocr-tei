@@ -7,7 +7,7 @@ updated: 2026-11-28
 
 # Terra review wave for Hersch and SZD
 
-This is a proposed protocol for a first wave of image-based transcription and layout review. Hersch is the principal SIDE case. SZD tests the approach on additional source types and its own TEI return route. The unit is an identified physical scan. A page label printed on the source is recorded separately.
+This protocol describes a proposed larger wave of image-based transcription and layout review. The [calibration](calibration.md) and [extension](extension.md) record which steps have been exercised. Hersch is the principal SIDE case. SZD tests the approach on additional source types and its own TEI return route. The unit is an identified physical scan. A page label printed on the source is recorded separately.
 
 ## Proposed wave and assignment
 
@@ -35,7 +35,7 @@ Use the same prompt in separate contexts. The coordinator supplies only the sour
 
 ## Page result and evidence
 
-The wave result format is a proposed interchange between the readings and the existing project tools. It needs an input validator and a converter to each project's staging format before a corpus run. Use newline-delimited JSON. Each assignment returns one record per physical scan, including unreadable, blocked and missing inputs. The coordinator checks the assigned IDs against the response, rejects duplicates and saves the original response before parsing.
+The result format is the interchange between readings and project staging. The calibration used newline-delimited JSON with one result per reader and physical scan. `scripts/eval/validate_terra_readings.py` checks assigned IDs, duplicate or missing rows and image hashes. The coordinator retains the original response. Hersch also exercised a scoped text proposal through the existing TEI return. Corpus-scale conversion of reconciled text and layout results to both staging formats remains open.
 
 | Part | Required content |
 |---|---|

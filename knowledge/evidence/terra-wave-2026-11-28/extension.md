@@ -11,7 +11,7 @@ The [first calibration](calibration.md) covered eight scans. This extension lock
 
 The entry validator checks each response and the current image against the manifest hash, reports duplicate, absent and invalid rows, and keeps reader uncertainty and unresolved scope explicit. It compares NFC and whitespace-normalized lines, coarse layout classes and the literal sequence of region labels. The labels are a review signal. A difference can concern granularity or paratext without changing the reading order of the main text.
 
-| Korpus | Paired scans | Both submitted a reading | Same nonempty line | Same coarse layout class | Full agreement without recorded uncertainty |
+| Korpus | Paired scans | Both returned a nonempty line | Matching normalized line | Same coarse layout class | Full agreement without recorded uncertainty |
 |---|---:|---:|---:|---:|---:|
 | Hersch | 16 | 12 | 12 | 15 | 3 |
 | SZD | 16 | 9 | 7 | 15 | 2 |
@@ -22,7 +22,7 @@ All 64 returns were accepted by the input checks. The strict comparison routes 2
 
 The [Hersch B/C candidate manifest](hersch-bc-candidate-manifest.json) retains four B scans from distinct documents and two conditional C scans of one document. The C document has prior entity evidence on another scan. See [selection and exposure](hersch-bc-selection.md). The source-only pass produced provisional column, page and caption boundaries for all six. The regions and line readings require independent confirmation before evaluation. Keep these documents separate from the calibration.
 
-The local SZD freeze preserves 63 confirmed object records with 329 physical scan records. Of the 240 text pages, 239 have a matching local image binding. The original transcription survives separately where it was archived. The other baseline field is an inference from unchanged acceptance and is labelled as such.
+The local SZD freeze preserves 329 physical scan records across 63 objects with human-set status (61 `approved`, two `gt_verified`). For 239 of the 240 text pages, a local image matched the stored scan ID and was hashed at freeze. The original HTR record does not carry a hash for checking historical image identity. The original transcription survives separately where it was archived. The other baseline field is an inference from unchanged acceptance and is labelled as such.
 
 A separate image-only Terra run read six short SZD pages whose original text was archived. After the reading, five selected regions could be aligned unambiguously to the confirmed text and original, covering 324 reference characters. Four had fewer character edits than the archived output. One matched in both output streams. The five observed regions had 49 original edits and zero Terra edits, with most edits due to an omitted stamp and a missing printed date label. An unresolved handwritten catalogue title stays unscored. Region selection after image reading, short excerpts and prior development exposure limit the result to these observations.
 

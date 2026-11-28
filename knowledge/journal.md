@@ -84,6 +84,18 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 116: reconcile the Terra record before publication
+
+**Occasion** The operator requested curation and publication of the project changes.
+
+**Goal** Reconcile the protocol and reported findings with the implementation and local evidence.
+
+**Course** Checked calibration counts, the candidate manifest and both scoped returns. Updated the protocol for the implemented intake, distinguished matching scan IDs from historical image identity, and identified the paired and diagnostic reading guides as local paths.
+
+**Status** The frozen B/C files remain candidates for the independent comparison. The public record contains the code and documentation of the checks.
+
+**Next steps** Confirm the reference scopes independently before scoring a prospective evaluation.
+
 ### 2026-11-28 Session 115: extend Terra calibration and check scoped returns
 
 **Occasion** The operator requested the next calibration, source freeze and conversion checks.
@@ -144,27 +156,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Record the independent image readings for flagged cases and controls before comparing configurations.
 2. Adjudicate disputed proposals and keep their release decisions separate from the technical receipts.
 
-### 2026-11-28 Session 111: distill scan-linked correction evidence
-
-**Occasion** The corpus audit and image-assisted OCR pilot produced distinct forms of evidence for the next Hersch iteration and the SIDE article.
-
-**Goal** Keep the observed comparisons and a testable proposal for traceable corrections in the knowledge base.
-
-**Course** Linked zero-region cases, the historical PAGE comparison, exact agreement with saved versions and the image-assisted pilot to the [dated verification record](verification.md#scan-linked-correction-evidence-28-november-2026). Turned the passage-level trace into a [proposed researcher story](specification.md#proposed-story-for-correction-evidence).
-
-**Status** Case evidence and technical verification were recorded. The targeted blank-page and OCR candidates remained isolated. Commits 020f8535 and e9d50485 implement physical scan resolution and the OCR protocol guard.
-
-**Next steps**
-
-1. Evaluate a version-bound receipt from scan through correction, review and delivery on one case.
-2. Resolve the reference readings and editorial scope before the prospective comparison.
-
-## Compact Archive (Sessions 1 to 110)
+## Compact Archive (Sessions 1 to 111)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 111, 2026-11-28. Distilled scan-linked correction evidence and recorded a proposed researcher story.
 
 - Session 110, 2026-11-28. Audited local provenance, correction variants, entity evidence and the scope of paired comparisons.
 
@@ -335,15 +334,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 110
+## Archive: full entries of sessions 69 to 111
 
-The full entries of sessions 69 to 110, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 111, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 111: distill scan-linked correction evidence
+
+**Occasion** The corpus audit and image-assisted OCR pilot produced distinct forms of evidence for the next Hersch iteration and the SIDE article.
+
+**Goal** Keep the observed comparisons and a testable proposal for traceable corrections in the knowledge base.
+
+**Course** Linked zero-region cases, the historical PAGE comparison, exact agreement with saved versions and the image-assisted pilot to the [dated verification record](verification.md#scan-linked-correction-evidence-28-november-2026). Turned the passage-level trace into a [proposed researcher story](specification.md#proposed-story-for-correction-evidence).
+
+**Status** Case evidence and technical verification were recorded. The targeted blank-page and OCR candidates remained isolated. Commits 020f8535 and e9d50485 implement physical scan resolution and the OCR protocol guard.
+
+**Next steps**
+
+1. Evaluate a version-bound receipt from scan through correction, review and delivery on one case.
+2. Resolve the reference readings and editorial scope before the prospective comparison.
 
 ### 2026-11-28 Session 110: count documented provenance across the Hersch corpus
 
