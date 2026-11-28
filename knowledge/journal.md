@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 107: freeze the SIDE comparison pages
+
+**Occasion** The operator commissioned the page freeze and first-reading preparation.
+
+**Goal** Fix the paired inputs and expose the editorial decisions at the facsimile.
+
+**Course** Screening and facsimile readers checked the proposed pages. Known exposure moved several pages to calibration. Local snapshots were verified against [the two manifests](verification.md#frozen-side-page-sets-28-november-2026).
+
+**Status** Inputs and editable first-reading sheets were prepared. Expert judgements and new processing remain open.
+
+**Next steps**
+
+1. Resolve scope and register questions in the first-reading sheets.
+2. Independently check and seal the completed reference before comparing pipeline outputs.
+
 ### 2026-11-28 Session 106: prospective SIDE comparison
 
 **Occasion** SIDE work reopened the historical delivery as a research baseline.
@@ -158,31 +173,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 2. Decide whether the running-head detector is widened or replaced, since it misses the apparatus behind those defects and demotes opening-page bylines that E105 and E108 place in scope.
 3. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
 
-### 2026-08-21 Session 102: speaker initials in interviews resolved to tier 1 (E128)
-
-**Occasion** The operator asked how the recall of the entity layer can be raised and chose to close the speaker-initials gap first, the repair class the recall evaluation had ranked highest.
-
-**Goal** Interview labels written as initials ("J.H.", "G.D.K.") reach tier 1 where the bearer is certain, the adjudicated judgments hold, and previews, mirror and overview carry the new state.
-
-**Course** Corpus check first: the labels sit at the head of `<p>` after an empty `<speaker/>` in 2330 and 2410, and inside `<speaker>` in 1220; the interviewer's full name appears nowhere in 2330 and 2410, so a document anchor cannot exist for her. Tests written for the hyphenated initials form, the paragraph-head and speaker-slot positions, the anchored and the list-unique resolution, and the negatives (prose position, unanchored two-letter label, shared initials). Lexicon and matcher implemented, one existing test updated because the full label "G.D.K." is now the mention. Corpus scan, verdict guard, preview run, mirror and overview regenerated.
-
-**Decisions**
-- E128: speaker-initials rule, document anchor or list-unique initials of at least three letters; rejected two-letter list-unique resolution and a per-document label key.
-- Deviation from the plan ordering "fresh draw precedes further rule work", operator decision of this session; the class was adjudicated, the guard binds it, and the new stratum is recorded in verification.md.
-
-**Status** Entity gates and ruff green; tier 1 5244 to 6090, worklist 3621 to 3125, 846 `speaker-initials` marks in 2330, 2410 and 1220; guard 0 violations, still-missing 9 to 3; previews 285/285 valid and text-invariant; documentation in this commit.
-
-**Next steps**
-1. Re-freeze decision, then the fresh draw over the current population including the E119 and E128 strata, with the recall remeasurement.
-2. Lexicon shape audit as the next plan item.
-3. The two remaining adjudicated misses ("avant J.-C." as a date formula, short title "Populaire") are operator questions, not rule gaps.
-
-## Compact Archive (Sessions 1 to 101)
+## Compact Archive (Sessions 1 to 102)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### August 2026: GND entity layer
+
+- Session 102, 2026-08-21. Resolved speaker initials in interviews (E128).
 
 - Session 101, 2026-08-21. Hardened entity attributes (E127).
 
@@ -333,15 +331,34 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 101
+## Archive: full entries of sessions 69 to 102
 
-The full entries of sessions 69 to 101, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 102, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-08-21 Session 102: speaker initials in interviews resolved to tier 1 (E128)
+
+**Occasion** The operator asked how the recall of the entity layer can be raised and chose to close the speaker-initials gap first, the repair class the recall evaluation had ranked highest.
+
+**Goal** Interview labels written as initials ("J.H.", "G.D.K.") reach tier 1 where the bearer is certain, the adjudicated judgments hold, and previews, mirror and overview carry the new state.
+
+**Course** Corpus check first: the labels sit at the head of `<p>` after an empty `<speaker/>` in 2330 and 2410, and inside `<speaker>` in 1220; the interviewer's full name appears nowhere in 2330 and 2410, so a document anchor cannot exist for her. Tests written for the hyphenated initials form, the paragraph-head and speaker-slot positions, the anchored and the list-unique resolution, and the negatives (prose position, unanchored two-letter label, shared initials). Lexicon and matcher implemented, one existing test updated because the full label "G.D.K." is now the mention. Corpus scan, verdict guard, preview run, mirror and overview regenerated.
+
+**Decisions**
+- E128: speaker-initials rule, document anchor or list-unique initials of at least three letters; rejected two-letter list-unique resolution and a per-document label key.
+- Deviation from the plan ordering "fresh draw precedes further rule work", operator decision of this session; the class was adjudicated, the guard binds it, and the new stratum is recorded in verification.md.
+
+**Status** Entity gates and ruff green; tier 1 5244 to 6090, worklist 3621 to 3125, 846 `speaker-initials` marks in 2330, 2410 and 1220; guard 0 violations, still-missing 9 to 3; previews 285/285 valid and text-invariant; documentation in this commit.
+
+**Next steps**
+1. Re-freeze decision, then the fresh draw over the current population including the E119 and E128 strata, with the recall remeasurement.
+2. Lexicon shape audit as the next plan item.
+3. The two remaining adjudicated misses ("avant J.-C." as a date formula, short title "Populaire") are operator questions, not rule gaps.
 
 ### 2026-08-21 Session 101: schema hardening for the entity attributes (E127)
 

@@ -1,0 +1,376 @@
+{
+  "baseline": "e4ab0c749e7b4f7ee077634871186b38f93f20cc",
+  "plan": "76de7252",
+  "scope": "Paired first reading for A/FR, A/DE and D/FR. The scans were selected after visual inspection, before new inference. No claim of random selection or independence from historical production. B and C omitted. Null means historical artifact unavailable. Source-only reference sheets are editable and excluded from source checksums.",
+  "pages": [
+    {
+      "document": "270",
+      "pdf_page": 2,
+      "role": "screened paired page; no documented targeted adjudication found",
+      "pdf": "inputs/data/source/pdf/270.pdf",
+      "image": "inputs/docs/images/270/270_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/270/270_p2.md",
+        "_p2.xml": "historical/docs/data/pages/270/270_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/270/270_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/270/270_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/270/270_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/270/270_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/270/270_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/270_p2.md"
+      }
+    },
+    {
+      "document": "270",
+      "pdf_page": 3,
+      "role": "screened paired page; no documented targeted adjudication found",
+      "pdf": "inputs/data/source/pdf/270.pdf",
+      "image": "inputs/docs/images/270/270_p003.png",
+      "baseline": {
+        "_p3.md": "historical/docs/data/pages/270/270_p3.md",
+        "_p3.xml": "historical/docs/data/pages/270/270_p3.xml",
+        "_entity_p3.xml": "historical/docs/data/pages/270/270_entity_p3.xml",
+        "_p003_layout.json": "historical/docs/data/pages/270/270_p003_layout.json",
+        "_p003_layout_gemini.json": "historical/docs/data/pages/270/270_p003_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/270/270_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/270/270_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/270_p3.md"
+      }
+    },
+    {
+      "document": "730",
+      "pdf_page": 2,
+      "role": "screened paired page; no documented targeted adjudication found",
+      "pdf": "inputs/data/source/pdf/730.pdf",
+      "image": "inputs/docs/images/730/730_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/730/730_p2.md",
+        "_p2.xml": "historical/docs/data/pages/730/730_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/730/730_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/730/730_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/730/730_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/730/730_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/730/730_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/730_p2.md"
+      }
+    },
+    {
+      "document": "730",
+      "pdf_page": 3,
+      "role": "screened paired page; no documented targeted adjudication found",
+      "pdf": "inputs/data/source/pdf/730.pdf",
+      "image": "inputs/docs/images/730/730_p003.png",
+      "baseline": {
+        "_p3.md": "historical/docs/data/pages/730/730_p3.md",
+        "_p3.xml": "historical/docs/data/pages/730/730_p3.xml",
+        "_entity_p3.xml": "historical/docs/data/pages/730/730_entity_p3.xml",
+        "_p003_layout.json": "historical/docs/data/pages/730/730_p003_layout.json",
+        "_p003_layout_gemini.json": null,
+        "_final.xml": "historical/docs/data/pages/730/730_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/730/730_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/730_p3.md"
+      }
+    },
+    {
+      "document": "1190",
+      "pdf_page": 1,
+      "role": "screened paired page; no documented targeted adjudication found",
+      "pdf": "inputs/data/source/pdf/1190.pdf",
+      "image": "inputs/docs/images/1190/1190_p001.png",
+      "baseline": {
+        "_p1.md": "historical/docs/data/pages/1190/1190_p1.md",
+        "_p1.xml": "historical/docs/data/pages/1190/1190_p1.xml",
+        "_entity_p1.xml": "historical/docs/data/pages/1190/1190_entity_p1.xml",
+        "_p001_layout.json": "historical/docs/data/pages/1190/1190_p001_layout.json",
+        "_p001_layout_gemini.json": "historical/docs/data/pages/1190/1190_p001_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/1190/1190_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/1190/1190_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/1190_p1.md"
+      }
+    }
+  ],
+  "files": [
+    [
+      "historical/docs/data/pages/1190/1190_entity_p1.xml",
+      4203,
+      "df99b491a37d787a2aa547f04bc6fc6a9a5c652dbaa813b0def0658da089e1b2",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1190/1190_entity_worklist.json",
+      533,
+      "0e7b6fe773d05b99f9244aa1df351fd8da47016aa38366ba0c29e9c09b62aebe",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1190/1190_final.xml",
+      33585,
+      "6a1da193fd846e4057af1d0f1c690f7c90c8dcfd28fc5d3b93cbf4059e25bcfd",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1190/1190_p001_layout.json",
+      13919,
+      "20a2a7f83ae459be4b68f0f4faca87f62c8074bae338640c057919249266cf6a",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1190/1190_p001_layout_gemini.json",
+      14917,
+      "9b4881a99afbf8697855dd037f608ce23a7b0be2a5b2b28fea532a18be9237fa",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1190/1190_p1.md",
+      2945,
+      "c58492d6a18cd5f373482e850e21efc40837825652696e116c100e7f32213977",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1190/1190_p1.xml",
+      4203,
+      "df99b491a37d787a2aa547f04bc6fc6a9a5c652dbaa813b0def0658da089e1b2",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_entity_p2.xml",
+      2394,
+      "af1d046ae048554cee8728bf33731fcc3edc9fb054ef8be1299f54773355e8a2",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_entity_p3.xml",
+      2824,
+      "6bdbe405bb1ec364a12f4ae5800a7ad644b9ab9842e7ee61d3bcbe3435090136",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_entity_worklist.json",
+      99,
+      "6003a5b26de90c020e8fb954ce9a466404eba88fe66ccefbef2b5e0bf19f3513",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_final.xml",
+      20363,
+      "0d683e2b5a45b971e1d542575f53652dfed93340af8a4633e46065a255cc0c78",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p002_layout.json",
+      2557,
+      "3984554c8bad937f739fffde9f58f47197da69d2ae74ff6f36188400bb046e61",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p002_layout_gemini.json",
+      4406,
+      "89adde6a0117c256c6d4072c9c48c4257690b17bde93d1d16b5f44b3ed0a08d1",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p003_layout.json",
+      1940,
+      "c36c1b2849e60b4d13aca7457e269c493b6c6605c690af5cf5dceea056a44bfe",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p003_layout_gemini.json",
+      4510,
+      "89cf5d83867bec8879505995f4ea9520cf45bc32c55ff66895c2e105fdb890bd",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p2.md",
+      1767,
+      "502f3fa8a2789007363a1d925132e4848dcabbfea66d06956230c118e38076f0",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p2.xml",
+      2394,
+      "af1d046ae048554cee8728bf33731fcc3edc9fb054ef8be1299f54773355e8a2",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p3.md",
+      2299,
+      "0998e8e17388728904415698197c657fa4bde0b8a99b43961198c893ffb7f402",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/270/270_p3.xml",
+      2824,
+      "6bdbe405bb1ec364a12f4ae5800a7ad644b9ab9842e7ee61d3bcbe3435090136",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_entity_p2.xml",
+      357,
+      "f99fe39552b229490be05e6bcab29377f7c5bb013f31cf520ee58947a6284eab",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_entity_p3.xml",
+      4557,
+      "6e760711de4d89ac4a463822ca468f5a51e5bb4c36b064d0cb7700362c83c33a",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_entity_worklist.json",
+      1799,
+      "2fd591e29c60577b75ab4b289425def5e297a133a6d6fa13b2e2e46e35aaf96e",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_final.xml",
+      46327,
+      "1d594cc3f4cc043c458e86b56a644a550d10ec5163542924ae0fe509026a58b6",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p002_layout.json",
+      357,
+      "60c9d345acaff5c690a93398518b1a544e2cd21d35b39ec53a3d25ff7ad3f0eb",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p002_layout_gemini.json",
+      1473,
+      "cc271df5f12ea8fe049f29efabae9a3c96b4d25db96600692cd9cc9f6e976256",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p003_layout.json",
+      1075,
+      "0b9e598444146f2551db1189406129719ed086e53fec3e3b008f9d65d38b32c1",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p2.md",
+      91,
+      "3cf58c9141901db315139efe39f20f77173e7eb9962a2772aa9211adeadd2d59",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p2.xml",
+      357,
+      "f99fe39552b229490be05e6bcab29377f7c5bb013f31cf520ee58947a6284eab",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p3.md",
+      4237,
+      "cb56ce45bca9aadc6f2b668e4bf469b2dc17361c1932baa83c9b583530203213",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/730/730_p3.xml",
+      4557,
+      "6e760711de4d89ac4a463822ca468f5a51e5bb4c36b064d0cb7700362c83c33a",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "inputs/data/source/pdf/1190.pdf",
+      3573306,
+      "b580805378121cb72c8408a80588f853cad2b45d54cc5b271d9244a499995fd5",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/270.pdf",
+      1955533,
+      "2d5a08816afb691ce7e130b90fcbda5ce56cc3236b0bb690cf2db176e35384b2",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/730.pdf",
+      7245601,
+      "df9976299b598f84c4bd76f2611d558ff1b4a25a09fd2cad40c69cf0d696a658",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/1190/1190_p001.png",
+      4724913,
+      "e3e835c0a80c4bd61b9db8272c0f54dcd6fadb5259a5ced6b878a19910335f86",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/270/270_p002.png",
+      663759,
+      "4c44ced3ea3704f8a13a4e3897de12a73bf444aa71d9f4c7aa29179f64c8941b",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/270/270_p003.png",
+      832739,
+      "3b7e4758c1d7dcb5852a734a3a3117ee0e886043fe0e2a6b8c13c203b02f173a",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/730/730_p002.png",
+      181682,
+      "fe82fc53402c6892164ef2b53c5833975dd1dcd0ac0fdb9e04738283d066730b",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/730/730_p003.png",
+      2379656,
+      "e7c0ac02ad021f638afc572bd6ad35166697be4355ab69c1cf86404e2136e768",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/1190_p1.md",
+      3008,
+      "836fd0229bee1720bff06bb1878ba77bb673a76bd86f5b527b2f59691de202c2",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/270_p2.md",
+      1784,
+      "52742d17dc903405fa00f2c370f8e9e12f2235a2b9ff053bbcff0b8ff53f2d55",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/270_p3.md",
+      2309,
+      "82ea511018ec1951ba9b94f29e343edef881cb02d0efd1b5eac341be42bd7457",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/730_p2.md",
+      97,
+      "1770c09f86a43cc0e13996b4f5cbdeae29af8d3004e007a03ccaa6183b564eee",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/730_p3.md",
+      4241,
+      "9dd4aaed463436d7ceb1f7ad168eeca64b1888a8b6ed9d09804c8e1df4cacd4c",
+      "local snapshot"
+    ],
+    [
+      "rules/data/entities/all_entities.json",
+      131871,
+      "242e94bda688c7fc778cfbdff6d0ac2c6e209b5291710dd5c1cc6f1e35df67a5",
+      "local snapshot"
+    ],
+    [
+      "rules/data/entities/marking_policy.json",
+      6458,
+      "4179647084b818bbaca6b317b75ae71559215eb4f88b9b678814ab36be554b36",
+      "local snapshot"
+    ],
+    [
+      "rules/data/schema/zbz_hersch.rng",
+      323926,
+      "e436a56c003065377d6196f88c11bb2b054f8ec8e22569c8d5e8de7f3db0c4fc",
+      "local snapshot"
+    ],
+    [
+      "rules/data/source/guidelines/Editionsrichtlinien_ZBZ.md",
+      29152,
+      "c6c0d33e1c1007a0b5c02557dcead74f1bdf20ad29e44cc4b41a77a99979d925",
+      "local snapshot"
+    ]
+  ]
+}

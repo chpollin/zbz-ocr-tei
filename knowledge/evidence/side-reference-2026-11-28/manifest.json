@@ -1,0 +1,1039 @@
+{
+  "baseline": "e4ab0c749e7b4f7ee077634871186b38f93f20cc",
+  "plan": "76de7252",
+  "scope": "Fixed paired regression and editorial calibration. No document-independent test set certified. Null means historical artifact unavailable. Source-only reference sheets are editable and excluded from source checksums.",
+  "pages": [
+    {
+      "document": "130",
+      "pdf_page": 1,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/130.pdf",
+      "image": "inputs/docs/images/130/130_p001.png",
+      "baseline": {
+        "_p1.md": "historical/docs/data/pages/130/130_p1.md",
+        "_p1.xml": "historical/docs/data/pages/130/130_p1.xml",
+        "_entity_p1.xml": "historical/docs/data/pages/130/130_entity_p1.xml",
+        "_p001_layout.json": "historical/docs/data/pages/130/130_p001_layout.json",
+        "_p001_layout_gemini.json": "historical/docs/data/pages/130/130_p001_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/130/130_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/130/130_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/130_p1.md"
+      }
+    },
+    {
+      "document": "130",
+      "pdf_page": 2,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/130.pdf",
+      "image": "inputs/docs/images/130/130_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/130/130_p2.md",
+        "_p2.xml": "historical/docs/data/pages/130/130_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/130/130_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/130/130_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/130/130_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/130/130_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/130/130_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/130_p2.md"
+      }
+    },
+    {
+      "document": "130",
+      "pdf_page": 10,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/130.pdf",
+      "image": "inputs/docs/images/130/130_p010.png",
+      "baseline": {
+        "_p10.md": "historical/docs/data/pages/130/130_p10.md",
+        "_p10.xml": "historical/docs/data/pages/130/130_p10.xml",
+        "_entity_p10.xml": "historical/docs/data/pages/130/130_entity_p10.xml",
+        "_p010_layout.json": "historical/docs/data/pages/130/130_p010_layout.json",
+        "_p010_layout_gemini.json": "historical/docs/data/pages/130/130_p010_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/130/130_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/130/130_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/130_p10.md"
+      }
+    },
+    {
+      "document": "130",
+      "pdf_page": 11,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/130.pdf",
+      "image": "inputs/docs/images/130/130_p011.png",
+      "baseline": {
+        "_p11.md": "historical/docs/data/pages/130/130_p11.md",
+        "_p11.xml": "historical/docs/data/pages/130/130_p11.xml",
+        "_entity_p11.xml": "historical/docs/data/pages/130/130_entity_p11.xml",
+        "_p011_layout.json": "historical/docs/data/pages/130/130_p011_layout.json",
+        "_p011_layout_gemini.json": "historical/docs/data/pages/130/130_p011_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/130/130_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/130/130_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/130_p11.md"
+      }
+    },
+    {
+      "document": "1620",
+      "pdf_page": 5,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/1620.pdf",
+      "image": "inputs/docs/images/1620/1620_p005.png",
+      "baseline": {
+        "_p5.md": "historical/docs/data/pages/1620/1620_p5.md",
+        "_p5.xml": "historical/docs/data/pages/1620/1620_p5.xml",
+        "_entity_p5.xml": "historical/docs/data/pages/1620/1620_entity_p5.xml",
+        "_p005_layout.json": "historical/docs/data/pages/1620/1620_p005_layout.json",
+        "_p005_layout_gemini.json": "historical/docs/data/pages/1620/1620_p005_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/1620/1620_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/1620/1620_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/1620_p5.md"
+      }
+    },
+    {
+      "document": "1060",
+      "pdf_page": 2,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/1060.pdf",
+      "image": "inputs/docs/images/1060/1060_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/1060/1060_p2.md",
+        "_p2.xml": "historical/docs/data/pages/1060/1060_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/1060/1060_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/1060/1060_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/1060/1060_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/1060/1060_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/1060/1060_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/1060_p2.md"
+      }
+    },
+    {
+      "document": "1060",
+      "pdf_page": 5,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/1060.pdf",
+      "image": "inputs/docs/images/1060/1060_p005.png",
+      "baseline": {
+        "_p5.md": "historical/docs/data/pages/1060/1060_p5.md",
+        "_p5.xml": "historical/docs/data/pages/1060/1060_p5.xml",
+        "_entity_p5.xml": "historical/docs/data/pages/1060/1060_entity_p5.xml",
+        "_p005_layout.json": "historical/docs/data/pages/1060/1060_p005_layout.json",
+        "_p005_layout_gemini.json": "historical/docs/data/pages/1060/1060_p005_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/1060/1060_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/1060/1060_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/1060_p5.md"
+      }
+    },
+    {
+      "document": "760",
+      "pdf_page": 4,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/760.pdf",
+      "image": "inputs/docs/images/760/760_p004.png",
+      "baseline": {
+        "_p4.md": "historical/docs/data/pages/760/760_p4.md",
+        "_p4.xml": "historical/docs/data/pages/760/760_p4.xml",
+        "_entity_p4.xml": "historical/docs/data/pages/760/760_entity_p4.xml",
+        "_p004_layout.json": "historical/docs/data/pages/760/760_p004_layout.json",
+        "_p004_layout_gemini.json": "historical/docs/data/pages/760/760_p004_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/760/760_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/760/760_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/760_p4.md"
+      }
+    },
+    {
+      "document": "2530",
+      "pdf_page": 2,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/2530.pdf",
+      "image": "inputs/docs/images/2530/2530_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/2530/2530_p2.md",
+        "_p2.xml": "historical/docs/data/pages/2530/2530_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/2530/2530_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/2530/2530_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/2530/2530_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/2530/2530_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/2530/2530_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/2530_p2.md"
+      }
+    },
+    {
+      "document": "3040",
+      "pdf_page": 3,
+      "role": "known regression",
+      "pdf": "inputs/data/source/pdf/3040.pdf",
+      "image": "inputs/docs/images/3040/3040_p003.png",
+      "baseline": {
+        "_p3.md": "historical/docs/data/pages/3040/3040_p3.md",
+        "_p3.xml": "historical/docs/data/pages/3040/3040_p3.xml",
+        "_entity_p3.xml": "historical/docs/data/pages/3040/3040_entity_p3.xml",
+        "_p003_layout.json": "historical/docs/data/pages/3040/3040_p003_layout.json",
+        "_p003_layout_gemini.json": "historical/docs/data/pages/3040/3040_p003_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/3040/3040_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/3040/3040_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/3040_p3.md"
+      }
+    },
+    {
+      "document": "80",
+      "pdf_page": 3,
+      "role": "facsimile calibration",
+      "pdf": "inputs/data/source/pdf/80.pdf",
+      "image": "inputs/docs/images/80/80_p003.png",
+      "baseline": {
+        "_p3.md": "historical/docs/data/pages/80/80_p3.md",
+        "_p3.xml": "historical/docs/data/pages/80/80_p3.xml",
+        "_entity_p3.xml": "historical/docs/data/pages/80/80_entity_p3.xml",
+        "_p003_layout.json": "historical/docs/data/pages/80/80_p003_layout.json",
+        "_p003_layout_gemini.json": "historical/docs/data/pages/80/80_p003_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/80/80_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/80/80_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/80_p3.md"
+      }
+    },
+    {
+      "document": "930",
+      "pdf_page": 2,
+      "role": "facsimile calibration",
+      "pdf": "inputs/data/source/pdf/930.pdf",
+      "image": "inputs/docs/images/930/930_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/930/930_p2.md",
+        "_p2.xml": "historical/docs/data/pages/930/930_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/930/930_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/930/930_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/930/930_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/930/930_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/930/930_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/930_p2.md"
+      }
+    },
+    {
+      "document": "2120",
+      "pdf_page": 2,
+      "role": "facsimile calibration",
+      "pdf": "inputs/data/source/pdf/2120.pdf",
+      "image": "inputs/docs/images/2120/2120_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/2120/2120_p2.md",
+        "_p2.xml": "historical/docs/data/pages/2120/2120_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/2120/2120_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/2120/2120_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/2120/2120_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/2120/2120_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/2120/2120_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/2120_p2.md"
+      }
+    },
+    {
+      "document": "480",
+      "pdf_page": 2,
+      "role": "facsimile calibration",
+      "pdf": "inputs/data/source/pdf/480.pdf",
+      "image": "inputs/docs/images/480/480_p002.png",
+      "baseline": {
+        "_p2.md": "historical/docs/data/pages/480/480_p2.md",
+        "_p2.xml": "historical/docs/data/pages/480/480_p2.xml",
+        "_entity_p2.xml": "historical/docs/data/pages/480/480_entity_p2.xml",
+        "_p002_layout.json": "historical/docs/data/pages/480/480_p002_layout.json",
+        "_p002_layout_gemini.json": "historical/docs/data/pages/480/480_p002_layout_gemini.json",
+        "_final.xml": "historical/docs/data/pages/480/480_final.xml",
+        "_entity_worklist.json": "historical/docs/data/pages/480/480_entity_worklist.json",
+        "local_mistral": "local-intermediates/output/mistral_results/480_p2.md"
+      }
+    }
+  ],
+  "files": [
+    [
+      "historical/docs/data/pages/1060/1060_entity_p2.xml",
+      2910,
+      "c5c20943d06f5888a246e4a82594f5f4bca86069786dc5ebe23fcf05fd60d398",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_entity_p5.xml",
+      2786,
+      "2217f2ee253bbaaca64db16e8c67762ecce2811b5e98cdc205cc62e4e27ff684",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_entity_worklist.json",
+      3586,
+      "a108e55bd19d656e47a3e11f28990ac8459d512ddadce7827b05a607ba80cfbd",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_final.xml",
+      25484,
+      "675959bfdfe6df4aacd4601217a9a7a7c373d1a1ebc7b9156442783bbe273f5a",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p002_layout.json",
+      2292,
+      "056739d50cb656fe9b3aa43c5ac4edf0b046f25663e4994a88f800ee647d09f6",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p002_layout_gemini.json",
+      2728,
+      "e162a0d49fdfd18dbff1d38de9cba85bb2f091c417a344092316076f4fa859a8",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p005_layout.json",
+      1315,
+      "c6261c4a5cad696e8a9371ec8cf4b7880a0a8f2eb1f2000c82da7228364964de",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p005_layout_gemini.json",
+      1502,
+      "56997d7970a2b6f75bca6f011a11e9a2a91e34d0b514be9475858693cebd406e",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p2.md",
+      1074,
+      "8d17e2ac66f4a2af557bc36d911c3b422d0d9472935bd28a320fffd894617b77",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p2.xml",
+      2362,
+      "adf6f3d3705a0c010319446a6a4ff1319792e3f90536d03e8c0297b84c7fd02e",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p5.md",
+      1788,
+      "6e1780854cfc398b5b30be77831e211d02eb5828688c80265601a8c1a848302c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1060/1060_p5.xml",
+      2786,
+      "2217f2ee253bbaaca64db16e8c67762ecce2811b5e98cdc205cc62e4e27ff684",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_entity_p1.xml",
+      862,
+      "93c03558e9e52ae19fb703fec957bf24022deb93aada7fa34711112ebfb9ed4f",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_entity_p10.xml",
+      3249,
+      "3b271431c914250dc2c092fb5d17c02da2faf001e2ed9318ac388014ed0f9686",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_entity_p11.xml",
+      3214,
+      "70203582e0593547392933eb86e214ac7141330fea9f6cbfaa5feafb1dbca125",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_entity_p2.xml",
+      2044,
+      "5f55fedf29d953ffed0c98692492842b0c04ee2022e0110c83be90cdb25b2a4b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_entity_worklist.json",
+      3437,
+      "17ef18c3ed12ef75b9d4959b5f9d65475329939b3e74f440affaed46773589f3",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_final.xml",
+      50942,
+      "940ac27e4d69e16a300c2a970441cab81f2e6cbe769c43df0435e28636201425",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p001_layout.json",
+      4351,
+      "de1553fccf882523b990df562fb7426dea83936d8240ad871ec39ebabd36f89f",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p001_layout_gemini.json",
+      5759,
+      "e884921d932434f7a1638a89a65bfb8857616456b40e05586e2885e674437492",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p002_layout.json",
+      632,
+      "97ac0d9f863b2766ab35010de572cad5da76db7a5b629d4474c4bbdd97f552b6",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p002_layout_gemini.json",
+      1801,
+      "c9fe973ff39d2de4656912f5671022ab8e9ab90caa92372cf12f537b066d56f6",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p010_layout.json",
+      1075,
+      "85a6c345a1fafa7e7f17b8674db2285a92de22cceaa7c789c5b003195926fc7f",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p010_layout_gemini.json",
+      1839,
+      "776faaca03d2ea295a12e04b036daa270c7afa11520e98de8efe9f47bb07bc84",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p011_layout.json",
+      769,
+      "2257ea9d2b09a0a0566350a16cefa7fe2442e4b4b9e29e3addcda8282ae9adb5",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p011_layout_gemini.json",
+      2112,
+      "6aae6bcb549a5fe81a3cf238a2af47599faa62b5cfa79e5c9e42a76fcdc541ef",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p1.md",
+      521,
+      "bed93dd950819f3d7731768056b965edae15528bb5989cc256d813744eec67a6",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p1.xml",
+      862,
+      "93c03558e9e52ae19fb703fec957bf24022deb93aada7fa34711112ebfb9ed4f",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p10.md",
+      1736,
+      "1fc8334711c3a7f5664526bb3d9062eb68a24504e06ac21b7f9c4fe6bb7fe221",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p10.xml",
+      3249,
+      "3b271431c914250dc2c092fb5d17c02da2faf001e2ed9318ac388014ed0f9686",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p11.md",
+      1671,
+      "15847bd1d03fa952e92535a60c5e614b670e2ddf927a3996d11cc8ba69469d4c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p11.xml",
+      3121,
+      "0b534eb7dc729d2990ff4432c883850655aa6693cb747ab731ca34b459832dba",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p2.md",
+      150,
+      "24d5cb842c22fe81e6998526c4e25d857590c0edff5ed1f1a5d594faffbf134b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/130/130_p2.xml",
+      2044,
+      "5f55fedf29d953ffed0c98692492842b0c04ee2022e0110c83be90cdb25b2a4b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_entity_p5.xml",
+      6480,
+      "faac4eb10591bc11a4374391dfa43519622057e2a4f17651b06a5613e96bc9c7",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_entity_worklist.json",
+      2985,
+      "49358a04845265654c6911ead3d5c7f8e721ea4321755e0867f45a1f98890151",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_final.xml",
+      24295,
+      "a53425a5aeb0cb72908701a193916a71672267029b0865ba16caf568e0474f2a",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_p005_layout.json",
+      566,
+      "aad7b6b0374b09c16e72408e58e4ee5dc4e33ca74329b21d577ae43b31fcd87b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_p005_layout_gemini.json",
+      1490,
+      "77aada632a8e21d390ee52d3f24ac89ab90502c23d3e95e8941849e1d218f85a",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_p5.md",
+      3927,
+      "4339a19cf7345940daf3a018efa311f9a0e1e24dd1d90043242b53fb1414cebf",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/1620/1620_p5.xml",
+      4464,
+      "ca2956740f82bfc42be5d3b588fa23ddbed9684ec696d81db584b3f2a30b8b5c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_entity_p2.xml",
+      747,
+      "c69b45bd069653ee3cc51c05d3ee645f66cc18f98e8560803345c6828ef2448b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_entity_worklist.json",
+      8428,
+      "238ca66f809c97f5b90b2193507a1f7c28f548ebac6175e6de82f072207e5217",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_final.xml",
+      50558,
+      "6318d1db8283f1de2e371b5abb0f4aa6c6365484a6a45042cc3e2c0caf0be31c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_p002_layout.json",
+      1401,
+      "13f5d6bb08baae515bc8e133e9fe9a6846cc99044d94b278c168b5f3392945f7",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_p002_layout_gemini.json",
+      2021,
+      "fa9b4a3b00a1a237088976e79c9893de4835e572c117760e0b818f887d474cd3",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_p2.md",
+      280,
+      "be231aa9bc6955bfc832718cbbab8a1f22d8183cc566a3a936c24258fb821e4b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2120/2120_p2.xml",
+      747,
+      "c69b45bd069653ee3cc51c05d3ee645f66cc18f98e8560803345c6828ef2448b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_entity_p2.xml",
+      5021,
+      "f278887fab14c3a919fa12fc8b432c88f1a4290e99843d2c1eba639d314374ab",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_entity_worklist.json",
+      2117,
+      "2d069af028a62b629a0ffbc04c30a2798db4e656180c1beb3e3b6d7eaa49cd5d",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_final.xml",
+      11172,
+      "be0b37d11f6631605390651e043a655318589e17fd3dc4e817075cfbb50f15a3",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_p002_layout.json",
+      3096,
+      "8e214789d327db193e50ea5b856275c1139ab3d63259fb2f43f9d67a3de63cbd",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_p002_layout_gemini.json",
+      6581,
+      "fe0e70eea168bd3218c4d9bf573308453e59058cdec26975c16b34e76d80ab50",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_p2.md",
+      3327,
+      "60e75c87c5f833d19ad99b661ed9e4ca541c5e001dbe111b6e0f95826de93a7c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/2530/2530_p2.xml",
+      4902,
+      "75d50f43dfed92e184c63a9b6718f8bdaa1ad9b8ec6405836263406acc520da8",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_entity_p3.xml",
+      8044,
+      "499e6b28711cde4f918376280d01e31bbce94a86e35637e74738815ffe87e7f5",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_entity_worklist.json",
+      49198,
+      "3347e065b18cc9ec3d8c259a72ef98498115e5ceb373d413acab9ab21d54db8b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_final.xml",
+      81742,
+      "6dba1e768067f40c569dcf3e7f91de4577940923d96f77b0af762426a89525e4",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_p003_layout.json",
+      2742,
+      "7e060aeda4889fed137f4a7ddd84029fd4b9ad1c6ad615a24e0e445b3be0bd4b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_p003_layout_gemini.json",
+      6304,
+      "8f6132b4ad38cdf1215c0d23573eb0b69f1184a7a6191c27e0bb0d06d37c0577",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_p3.md",
+      6903,
+      "4ec6acbce94de736b0ac29d13a7b9fa123fbb9c95f419f204ba38f6b514f3c08",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/3040/3040_p3.xml",
+      7930,
+      "0b10c75dabcdf24550678d06f2a9e253d7532c7c2d9830eb37d48deefa519655",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_entity_p2.xml",
+      4481,
+      "82e61a6462bd7a2c88f818d2d32ac47006462797c13f04970c27873b80eacd0b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_entity_worklist.json",
+      99,
+      "da151ff5b4c284f901785a0a40abcf6d24a814d553daaea0e1327ad01fbb4fdf",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_final.xml",
+      14335,
+      "e20296366b8f3c7612a3de7b4a738296622389b8e3d607b2c340972b7fab56ea",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_p002_layout.json",
+      3039,
+      "70c148a81394e8556b841930f4a90a4c0221b10067815cf859c81e708c8d25e3",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_p002_layout_gemini.json",
+      3377,
+      "ab68bc3c5e8d08f6d37f7fa374585cb3d9f0af9b388512e4fb207edb15f1448f",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_p2.md",
+      3512,
+      "e531e87b9542e1067b8cd1d9d8f6d67e717a7fe4b4bb0d7ee6a834d5f257302c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/480/480_p2.xml",
+      4481,
+      "82e61a6462bd7a2c88f818d2d32ac47006462797c13f04970c27873b80eacd0b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_entity_p4.xml",
+      4180,
+      "34caf59a8afea55656cfb5d9ac7042127c30df70a3d492b9611a40c5ba20ae09",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_entity_worklist.json",
+      22172,
+      "41e247fcd61d11c1ab089a9c8a493b5fbab05d74b873137b4f37c0a5deff0b21",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_final.xml",
+      57182,
+      "9372d3c9166ddc4a09c1eaddc42e44c90d42b5f5a00b2d14922fe6bfaab683c0",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_p004_layout.json",
+      765,
+      "e1267c5d487f27d572b6ee4c4f76b318419fd7edf4a3d9e7b90f173877dd73cc",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_p004_layout_gemini.json",
+      2679,
+      "dfd163780bf4ceeef21db9778617370ec4cb4b9c43d477663809f9666173cf2b",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_p4.md",
+      3221,
+      "b5dddd50714575040ffea8f12d8ed2ba083d0d8a81a671d0ab908be5040bef3e",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/760/760_p4.xml",
+      4008,
+      "d465f9d44dce67829f2d57634af4c4c8702e84f7c726899ec497fb510f93abae",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_entity_p3.xml",
+      3519,
+      "a454519583cb028a2865e869b036d3eed09f01f3f2c3cb5ca1e9b41f6f456561",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_entity_worklist.json",
+      1849,
+      "c4615398099dae214ddc92d1253fdb1ddc8c5061a5af6f78640e28cca3cea6c8",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_final.xml",
+      41389,
+      "d28f3e8f61ae59c15358198babb0b0c3effee4e8f2811b14b01360f2b4140a0c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_p003_layout.json",
+      1943,
+      "cbbb1d8d709cc3e3b7f6fe158ec9363fa9ace5d365d4d05cb0ee23898ea87a26",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_p003_layout_gemini.json",
+      5418,
+      "57a08654ad08f7341ac57a8bcd8c9bfee264c2d9309cd073b222b9da87bc2e02",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_p3.md",
+      2955,
+      "ce8e731b4e923a942cdbd6c0023b41033be0388a8e96d53853c241f05191b83c",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/80/80_p3.xml",
+      3519,
+      "a454519583cb028a2865e869b036d3eed09f01f3f2c3cb5ca1e9b41f6f456561",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_entity_p2.xml",
+      5937,
+      "d423bbf54dc3b79124a7b3a2bcebb95392084cf904f5d14aa235aea8866867ed",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_entity_worklist.json",
+      518,
+      "e7a5af0df1d8f20bbc03368d8c1c0a2138be47dee2d3ebb859c61c64f35cbaef",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_final.xml",
+      22183,
+      "31d788e151c6d95a17aabd5af25be5ccb25241c685f587fea8b309650f95afe6",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_p002_layout.json",
+      1128,
+      "6768e4dc094c962f838ae3e4a77cf1c4334b111e9923b5a14d8cf95fee0e3a76",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_p002_layout_gemini.json",
+      2226,
+      "b68f0f8cf372c7f69ad890efe735c142e7c22be87b2b712fd4f47d0c7205c9af",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_p2.md",
+      5392,
+      "57843bb496e720f62bcbdcf497f110f1b8c5806d7f76c5ad822ef737e023c3da",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "historical/docs/data/pages/930/930_p2.xml",
+      5937,
+      "d423bbf54dc3b79124a7b3a2bcebb95392084cf904f5d14aa235aea8866867ed",
+      "git:e4ab0c749e7b4f7ee077634871186b38f93f20cc"
+    ],
+    [
+      "inputs/data/source/pdf/1060.pdf",
+      2588376,
+      "36cb2ac8d32279a96df6568225d01ccdfa7a3591546b8e1dfbeb9830cba405b0",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/130.pdf",
+      501231,
+      "56631d85fcc406249b20082ca4939643e1513f1bbcbee1d6a2ac7642554ac5c4",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/1620.pdf",
+      1322189,
+      "23bb7e63183ade444ba24a91581f7e8f89c56703bfb500f0ab0fb11a8f1810bb",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/2120.pdf",
+      5313339,
+      "a84925f7fa7b912df35453e8e2633321a0d809f5ad0360715551edd836152e23",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/2530.pdf",
+      79860,
+      "cec68718d0669f4768894d04bb204083bd197da3bcd9557a6ec56fe3055492ea",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/3040.pdf",
+      5233129,
+      "c4a5196b8a9b43037e37602a86418a589b0c8cb413f7d1dd516c2aafeccd1290",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/480.pdf",
+      784588,
+      "a71608919dd0b18a21a8c2d4c92b5dbb3aeb1dc139084de2b8521558df66f866",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/760.pdf",
+      8086143,
+      "6810a86538bf44e1611a2b95d1e324bc17d4406cfd6984aa20d57967915c5722",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/80.pdf",
+      6457577,
+      "046dfc6f24616743edfed4b3ca01fee183665be4865911fd8c6597cdaf277d73",
+      "local snapshot"
+    ],
+    [
+      "inputs/data/source/pdf/930.pdf",
+      875454,
+      "dcfa63ce72e57f9973756101d5b51bd56a06d220a2ebe7667fdaf6949f17363c",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/1060/1060_p002.png",
+      553922,
+      "9b3f0330ee6b65cc314da2cc097d3a87136a86fb9585184f67e66b8fd9625131",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/1060/1060_p005.png",
+      878968,
+      "66bd2991844142c2c6a735e739fa134c9be44bec773bac63e22f3f3a83014dad",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/130/130_p001.png",
+      139437,
+      "58221ebcb04104a68323d49d182c5cdb3921b4c3d700609933b15ca2f18ad1f8",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/130/130_p002.png",
+      101531,
+      "dd496d6c4c0d9979bd0990bd60248359c28765e100b073d3bf74e927b14e7b58",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/130/130_p010.png",
+      282545,
+      "ac3c42995cfd8d9f3908522dd91b0f892a15e58f1704329ca316716e2e10fe4b",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/130/130_p011.png",
+      278005,
+      "9d96b4164d5bbb75b3da0509c05bc3faa18b718d29b7b4ade911613626f38732",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/1620/1620_p005.png",
+      507282,
+      "1d3082d2a146ee4e737f3dc0bab69ca00910fb761d5e16ac7fc5842e90700e3b",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/2120/2120_p002.png",
+      270394,
+      "4eb6c18b3bcb095407934ef08a1c617879407d5028908a50e41ff53be0c57f84",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/2530/2530_p002.png",
+      410817,
+      "87198151cfbfee5d2fa89b0a2be18f9052dae4d5dc41b21211614d08a99d2b6f",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/3040/3040_p003.png",
+      1836689,
+      "680c8d60e2259fd360e99bce3a9f7ce72f322f0c5e4895c17cfd79c96ac3d4ec",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/480/480_p002.png",
+      838098,
+      "73df98cfc0932f7cd34dced03882cf3fc0d9f86acb9d9b89139e1a71a2bdb16f",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/760/760_p004.png",
+      1685921,
+      "2b9b726ff8e1bbbde4acc23d262823728566af592fc632c395104a9cad8d8bab",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/80/80_p003.png",
+      1736563,
+      "4b7fc27869cab7fc68cffe30744e3022c9d45120f13c45366cd5881f771c35be",
+      "local snapshot"
+    ],
+    [
+      "inputs/docs/images/930/930_p002.png",
+      757658,
+      "9aa2fec36b50b943fd0d44773df9118119f9f9a4e2ed26ac658ea1782b871a40",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/1060_p2.md",
+      1087,
+      "2d72cf9a044e7f7067bc2f84ab81f04ff27a624dd4a933c5c6d468051601c422",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/1060_p5.md",
+      1794,
+      "7bbf49914554152273d14b4e20de789c4a8a6db8433e8824bba74fa1faef27d1",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/130_p1.md",
+      565,
+      "1534cda9c653ff4452e24d14e7adfdf414e6cdc520f8cbb0ec78224c41a1784e",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/130_p10.md",
+      1740,
+      "ea3b38ac1177f2dd475d4bb9e8422aa842c44880a646aa74ff168f3282fa1691",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/130_p11.md",
+      1675,
+      "17207d5470f3ab4e6eb446633ea710c83baa595925895468cc4b3cd6c64051f1",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/130_p2.md",
+      160,
+      "5c5e34e11a00c72243772417d943fa200681cd89de5e0790e526ebd15f2f3aef",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/1620_p5.md",
+      3937,
+      "5a09fc56b13995458e71b321d0eafc9426934268c688459625f8850c40af19ba",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/2120_p2.md",
+      292,
+      "49883b2576ed3cdc2d12bcd0a212dc14d6fef9912e5460960c3deafbf8eb9f9f",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/2530_p2.md",
+      3351,
+      "1bb975f883737d26cb41124f3fb8fab9b8162358450f7c17f8d2f6b8c31eaed3",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/3040_p3.md",
+      6927,
+      "ddec93ac4c7bf2a50311970996ae8c778b5b1428d4c43a8b09c2219fbcacd51c",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/480_p2.md",
+      3539,
+      "cef695cd96f34d27506b00a6e13b993df6c6bc71514a092990633cbe316263bb",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/760_p4.md",
+      3241,
+      "55632a1b537790e333d502e6486d0fe254b587d6c767706dc4dca452adb37bfd",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/80_p3.md",
+      2967,
+      "d0e43d16d08762bbd25370ce2c830f16ffdf41e5b955195f330e923b79b1943d",
+      "local snapshot"
+    ],
+    [
+      "local-intermediates/output/mistral_results/930_p2.md",
+      5408,
+      "44789c924687c7d56257bc6d8d2a84f9c4c7578d3860464478d244a103d5b78c",
+      "local snapshot"
+    ],
+    [
+      "rules/data/entities/all_entities.json",
+      131871,
+      "242e94bda688c7fc778cfbdff6d0ac2c6e209b5291710dd5c1cc6f1e35df67a5",
+      "local snapshot"
+    ],
+    [
+      "rules/data/entities/marking_policy.json",
+      6458,
+      "4179647084b818bbaca6b317b75ae71559215eb4f88b9b678814ab36be554b36",
+      "local snapshot"
+    ],
+    [
+      "rules/data/schema/zbz_hersch.rng",
+      323926,
+      "e436a56c003065377d6196f88c11bb2b054f8ec8e22569c8d5e8de7f3db0c4fc",
+      "local snapshot"
+    ],
+    [
+      "rules/data/source/guidelines/Editionsrichtlinien_ZBZ.md",
+      29152,
+      "c6c0d33e1c1007a0b5c02557dcead74f1bdf20ad29e44cc4b41a77a99979d925",
+      "local snapshot"
+    ]
+  ]
+}
