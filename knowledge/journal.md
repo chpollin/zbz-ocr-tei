@@ -14,7 +14,7 @@ status: active
 language: en
 version: 1.0
 created: 2026-01-29
-updated: 2026-08-26
+updated: 2026-11-28
 authors: [Christopher Pollin]
 related: [decisions, index]
 ---
@@ -84,6 +84,20 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 110: count documented provenance across the Hersch corpus
+
+**Occasion** The operator asked for a corpus overview of the methods, corrections and recorded checks.
+
+**Goal** Show how many pages, annotations and workflow events have an identifiable processing or review record.
+
+**Course** Counted retained page artifacts and deduplicated correction records by document and page per model. Compared saved correction outputs with their available Mistral baseline. Counted entity roles in the preview and the separate agent pilot, and status histories in the per-object manifests.
+
+**Decisions** Keep documented pages, text differences, entity roles and workflow events as separate counting units. The current correction files establish differences from their available OCR counterparts. Their counts do not measure correction accuracy or the number of provider calls.
+
+**Status** The aggregate JSON and plot in `output/audits/provenienz-2026-11-28/` were read back through the local server. The source inventory contains 286 PDFs and 285 delivery TEI files. The two named OCR post-correction models have 2,030 and 382 unique page records, respectively. Of the saved comparable outputs, 725 and 241 pages have textual differences from their OCR counterparts. Preview roles comprise 6,084 matcher marks and 482 additional agent review roles. The manifests record three changes on one object. The plot and the reusable calculation remain in the ignored output directory.
+
+**Next steps** Any estimate of how often corrections actually entered delivery requires a version-bound comparison of the consumed inputs and the delivered TEI.
+
 ### 2026-11-28 Session 109: stage a Hersch editor return
 
 **Occasion** The Hersch editor could import pipeline TEI and download edited XML. The pipeline had no receiving step.
@@ -144,32 +158,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Seal the inputs and screen the candidate documents.
 2. Obtain independent reference annotations before comparing configurations.
 
-### 2026-08-26 Session 105: entity provenance recast as activity roles, AI-agent phase made executable (E131)
-
-**Occasion** The operator rejected ordinal certainty labels for entity annotations and asked for the third workflow phase, in which an AI agent inspects the available evidence, annotates TEI and invokes validation or an independent language-model judgment.
-
-**Goal** Entity marks state the activities that produced and checked them, and the AI-agent phase has an executable, evidence-bound path from context assembly to a separate validated TEI preview.
-
-**Course** Extracted entity provenance into `entity_provenance.py`, removed entity `@cert`, remapped facsimile judgments to agent review, and taught viewer and overview to display provenance and annotation path. Built `entity_agent_context.py` to bind facsimile, TEI, transcription, schema, guidelines and closed candidates; built `entity_agent_review.py` to validate complete structured decisions, independent judge records, hashes, RelaxNG and text invariance into a separate preview. Added synthetic gates, regenerated the 285-document preview and 4115-page mirror, updated the client report, knowledge base and command inventory, then inspected the facsimile and completed a real agent run for document 1060 page 5.
-
-**Decisions**
-- E131: entity evidence is recorded as ordered activity roles in `@resp`, while the deterministic matcher rule remains in `@source`; rejected `high`, `medium` and `low` in entity `@cert`, because those labels do not identify the evidential path.
-- Agent review, agent annotation, independent language-model judgment and person-bound editorial verification remain separate responsibility statements; rejected mapping a machine judgment to editorial verification, because that would erase the accountable human act (E131).
-- Agent output remains a separate preview with a run-provenance record and never writes the delivered TEI or viewer mirror; rejected autonomous stock writes before the existing release gate (E131).
-
-**Status** Ruff and the three JavaScript syntax checks passed; 2452 repository tests passed. The corpus preview was schema-valid and text-invariant for 285 of 285 documents, with 6084 deterministic marks and 482 marks carrying an additional agent-review role. The mirror reproduced byte-identically at 4115 pages and contains no entity `@cert`. Context `ctx-f166fce9686870d563c6` binds ten inputs for the two closed candidates on document 1060 page 5; the live agent run accepted both supplied identities and produced a schema-valid, text-invariant preview with the agent-annotation role and no editor-verification role. Code, tests, generated mirror and documentation stand in the working tree uncommitted; `output/tei_final/` is unchanged.
-
-**Next steps**
-1. Run the M5 calibration over an adjudicated subset and compare agent decisions with the existing verdict store.
-2. Bind the editorial-verification role to a named editor account in the curation tool before that role is emitted.
-3. Decide with ZBZ whether `@resp` and `@source` enter delivery, then release the existing M7 stock-write gate separately.
-
-## Compact Archive (Sessions 1 to 104)
+## Compact Archive (Sessions 1 to 105)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### August 2026: GND entity layer
+
+- Session 105, 2026-08-26. Recorded entity activity roles and made the separate agent annotation path executable (E131).
 
 - Session 104, 2026-08-21. Rebuilt running-head detection and corrected the apparatus audit ground truth (E130).
 
@@ -326,15 +322,35 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 104
+## Archive: full entries of sessions 69 to 105
 
-The full entries of sessions 69 to 104, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 105, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-08-26 Session 105: entity provenance recast as activity roles, AI-agent phase made executable (E131)
+
+**Occasion** The operator rejected ordinal certainty labels for entity annotations and asked for the third workflow phase, in which an AI agent inspects the available evidence, annotates TEI and invokes validation or an independent language-model judgment.
+
+**Goal** Entity marks state the activities that produced and checked them, and the AI-agent phase has an executable, evidence-bound path from context assembly to a separate validated TEI preview.
+
+**Course** Extracted entity provenance into `entity_provenance.py`, removed entity `@cert`, remapped facsimile judgments to agent review, and taught viewer and overview to display provenance and annotation path. Built `entity_agent_context.py` to bind facsimile, TEI, transcription, schema, guidelines and closed candidates; built `entity_agent_review.py` to validate complete structured decisions, independent judge records, hashes, RelaxNG and text invariance into a separate preview. Added synthetic gates, regenerated the 285-document preview and 4115-page mirror, updated the client report, knowledge base and command inventory, then inspected the facsimile and completed a real agent run for document 1060 page 5.
+
+**Decisions**
+- E131: entity evidence is recorded as ordered activity roles in `@resp`, while the deterministic matcher rule remains in `@source`; rejected `high`, `medium` and `low` in entity `@cert`, because those labels do not identify the evidential path.
+- Agent review, agent annotation, independent language-model judgment and person-bound editorial verification remain separate responsibility statements; rejected mapping a machine judgment to editorial verification, because that would erase the accountable human act (E131).
+- Agent output remains a separate preview with a run-provenance record and never writes the delivered TEI or viewer mirror; rejected autonomous stock writes before the existing release gate (E131).
+
+**Status** Ruff and the three JavaScript syntax checks passed; 2452 repository tests passed. The corpus preview was schema-valid and text-invariant for 285 of 285 documents, with 6084 deterministic marks and 482 marks carrying an additional agent-review role. The mirror reproduced byte-identically at 4115 pages and contains no entity `@cert`. Context `ctx-f166fce9686870d563c6` binds ten inputs for the two closed candidates on document 1060 page 5; the live agent run accepted both supplied identities and produced a schema-valid, text-invariant preview with the agent-annotation role and no editor-verification role. Code, tests, generated mirror and documentation stand in the working tree uncommitted; `output/tei_final/` is unchanged.
+
+**Next steps**
+1. Run the M5 calibration over an adjudicated subset and compare agent decisions with the existing verdict store.
+2. Bind the editorial-verification role to a named editor account in the curation tool before that role is emitted.
+3. Decide with ZBZ whether `@resp` and `@source` enter delivery, then release the existing M7 stock-write gate separately.
 
 ### 2026-08-21 Session 104: running-head detection rebuilt on repetition, audit ground truth corrected (E130)
 
