@@ -26,6 +26,8 @@ The local SZD freeze preserves 329 physical scan records across 63 objects with 
 
 A separate image-only Terra run read six short SZD pages whose original text was archived. After the reading, five selected regions could be aligned unambiguously to the confirmed text and original, covering 324 reference characters. Four had fewer character edits than the archived output. One matched in both output streams. The five observed regions had 49 original edits and zero Terra edits, with most edits due to an omitted stamp and a missing printed date label. An unresolved handwritten catalogue title stays unscored. Region selection after image reading, short excerpts and prior development exposure limit the result to these observations.
 
+A [replay with the SZD project normalizer](https://github.com/chpollin/szd-htr-ocr-pipeline/blob/71105215644898cbd1adbafafa98ac4178dd5bcd/knowledge/transcription-verification.md#gepaarter-vergleich-auf-eingefrorenen-textregionen) used the same five selected regions. It counted 326 normalized reference characters, 51 archived HTR edits and four edits in the new reading. Three regions improved, one was unchanged and one worsened. The earlier exploratory count used a different normalization. These figures are a paired comparison of selected regions against human-collated model transcriptions.
+
 ## TEI return
 
 The SZD pilot for physical scan 143/161 stages the five printed table headers and a gap for the undelivered part of the transcription. It preserves the source version, ordered pages, facsimile and other document text. The output records its proposal, source review and technical check separately. The real offline return found the unique source record and the replay reused the candidate. Its status is draft.

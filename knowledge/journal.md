@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 117: verify Hersch reference readiness
+
+**Occasion** The operator asked to complete the executable work for the prospective comparison.
+
+**Goal** Establish which frozen scans can proceed to reference alignment and show their missing inputs by stratum.
+
+**Course** Added the [reference readiness audit](evidence/terra-wave-2026-11-28/hersch-bc-selection.md#reference-readiness-audit). Replayed it against the frozen project files and transferred the existing image-only rectangles to a local provisional companion. Tested stale files, out-of-bounds coordinates, missing inputs and unresolved regions that still prevent pairing after a review is recorded.
+
+**Status** All thirty scan-to-file checks matched. The replay accepted fifteen provisional rectangles across six scans. The four eligible B scans still needed adopted references, and the strict C stratum had no eligible scan.
+
+**Next steps**
+
+1. Resolve the scope of the provisional regions and record independent reference readings.
+2. Freeze a C document without documented prior use and check its eligibility before comparison.
+
 ### 2026-11-28 Session 116: reconcile the Terra record before publication
 
 **Occasion** The operator requested curation and publication of the project changes.
@@ -141,27 +156,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Freeze the corpus and document partitions and record any missing strata.
 2. Validate the page result and TEI staging workflow with a small calibration run.
 
-### 2026-11-28 Session 112: audit the corpus and stage correction batches
-
-**Occasion** The operator commissioned a corpus-scale quality audit and provenance-preserving returns.
-
-**Goal** Give each source scan a technical audit row and preserve correction evidence through staging.
-
-**Course** Joined the strict delivery audit with the source catalogue and physical PDF pages. Reused the reading-order and blank-text diagnostics and selected control scans by layout type. Exercised the batch return on actual Hersch document inputs and tested blocked cases and retries. See [corpus rollout verification](verification.md#corpus-rollout-verification).
-
-**Status** The audit reconciled 286 local PDFs with 4,152 physical scans. It found 285 schema-valid deliveries and one missing delivery. The return stages candidates and their linked evidence in an isolated output slot.
-
-**Next steps**
-
-1. Record the independent image readings for flagged cases and controls before comparing configurations.
-2. Adjudicate disputed proposals and keep their release decisions separate from the technical receipts.
-
-## Compact Archive (Sessions 1 to 111)
+## Compact Archive (Sessions 1 to 112)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 112, 2026-11-28. Audited 286 PDFs and 4,152 physical scans, including 285 schema-valid deliveries and one missing delivery, and tested evidence-preserving batch returns.
 
 - Session 111, 2026-11-28. Distilled scan-linked correction evidence and recorded a proposed researcher story.
 
@@ -334,15 +336,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 111
+## Archive: full entries of sessions 69 to 112
 
-The full entries of sessions 69 to 111, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 112, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 112: audit the corpus and stage correction batches
+
+**Occasion** The operator commissioned a corpus-scale quality audit and provenance-preserving returns.
+
+**Goal** Give each source scan a technical audit row and preserve correction evidence through staging.
+
+**Course** Joined the strict delivery audit with the source catalogue and physical PDF pages. Reused the reading-order and blank-text diagnostics and selected control scans by layout type. Exercised the batch return on actual Hersch document inputs and tested blocked cases and retries. See [corpus rollout verification](verification.md#corpus-rollout-verification).
+
+**Status** The audit reconciled 286 local PDFs with 4,152 physical scans. It found 285 schema-valid deliveries and one missing delivery. The return stages candidates and their linked evidence in an isolated output slot.
+
+**Next steps**
+
+1. Record the independent image readings for flagged cases and controls before comparing configurations.
+2. Adjudicate disputed proposals and keep their release decisions separate from the technical receipts.
 
 ### 2026-11-28 Session 111: distill scan-linked correction evidence
 
