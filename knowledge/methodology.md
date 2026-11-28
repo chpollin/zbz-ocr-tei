@@ -14,7 +14,7 @@ status: complete
 language: en
 version: 1.0
 created: 2026-03-15
-updated: 2026-08-26
+updated: 2026-11-28
 authors: [Christopher Pollin]
 related: [index, project, specification, pipeline, workflow, verification, decisions, journal]
 absorbed:
@@ -34,9 +34,9 @@ verifiable.
 
 ## Epistemic Infrastructure
 
-Agent reliability scales with the quality of the epistemic infrastructure the model
-operates in. Model capability alone does not carry it; the gap between SWE-bench and
-SWE-bench Pro reaches about 60 percentage points with identical models.
+In a digital edition, epistemic infrastructure is the set of data structures, records and procedures through which a reader can examine how an editorial claim was made and assessed. For a passage produced or revised with an agent, this includes its facsimile anchor, the recorded production and review activities, and the link to the version in which the result appears. An OCR variant can agree with a delivery passage while its role in producing that passage remains unknown. A candidate can pass technical checks while the reading or decision to incorporate it remains open. See the [scan-linked correction evidence](verification.md#scan-linked-correction-evidence-28-november-2026).
+
+Promptotyping describes how the project develops and checks the workflow. The epistemic infrastructure is what that workflow makes available for examining particular readings and decisions. The Hersch case shows which links can be inspected and where the production record is incomplete. Any claim about actual reader behaviour requires a separate study.
 
 For agents the repository is the primary interface. Three properties must hold:
 

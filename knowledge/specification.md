@@ -14,7 +14,7 @@ status: complete
 language: en
 version: 1.0
 created: 2026-07-07
-updated: 2026-08-26
+updated: 2026-11-28
 authors: [Christopher Pollin]
 related: [project, tei-mapping, pipeline, workflow, verification, decisions]
 ---
@@ -207,6 +207,14 @@ of defect it deliberately leaves uncovered, is described in
 - Epic E, measurement. As the project lead, I can cite the fidelity CER with a variance
   band, the run-to-run stability of the pipeline being measured (E100), and reproduce
   every published figure from a command.
+
+### Proposed story for correction evidence
+
+As an edition researcher, I want to open a changed passage at its physical scan and see the input, proposed change, review and version of the edition that contains it, so that I can assess the passage and cite the corresponding version.
+
+The acceptance example starts from the delivered TEI anchor and resolves to the identified scan or region. It exposes the input and output hashes, the script and its revision or the model deployment and run settings, the selected text, the review evidence and the actor responsible for the decision. The record shows whether the candidate was incorporated, held or rejected. A schema check, an agent's reading and an editorial decision appear as separate events. When evidence is missing or readings conflict, the example shows that status and any available alternatives.
+
+For an evaluation of correction quality, compare outputs on the same scans and the same transcribed regions against a reference prepared before viewing those outputs. Freeze input and reference versions, record prior document exposure, and show uncertainty in the reference readings. Report improvements, unchanged passages, regressions and omissions by document alongside any aggregate. See [the dated evidence and cases](verification.md#scan-linked-correction-evidence-28-november-2026).
 
 ## Scope
 

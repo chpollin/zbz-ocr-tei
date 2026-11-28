@@ -14,7 +14,7 @@ status: complete
 language: en
 version: 1.0
 created: 2026-01-29
-updated: 2026-08-26
+updated: 2026-11-28
 authors: [Christopher Pollin]
 related: [project, specification, tei-mapping, pipeline, workflow, methodology, verification, decisions, journal]
 ---
@@ -65,7 +65,8 @@ Each path names the documents to read for one task, in the order they are needed
 - To measure or report quality, take the measurement method from the CER section of
   methodology.md, the finding register and the appendix from verification.md, the values
   from `docs/data/cer_statistics.json`, and the reference corpus with its exception catalog
-  from the data section of project.md.
+  from the data section of project.md. For SIDE, use the [scan-linked correction evidence](verification.md#scan-linked-correction-evidence-28-november-2026)
+  and the [proposed correction-evidence story](specification.md#proposed-story-for-correction-evidence).
 - To work on the entity layer, take the target model and its rules from tei-mapping.md, the
   instruments of the entity stage from pipeline.md, the sampling method, the adjudication
   protocol and the results from verification.md, the milestones M4 to M7 and the open
