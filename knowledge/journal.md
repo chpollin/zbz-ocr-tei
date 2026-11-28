@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 115: extend Terra calibration and check scoped returns
+
+**Occasion** The operator requested the next calibration, source freeze and conversion checks.
+
+**Goal** Bind parallel responses, candidate reference regions and case-level return checks to identified scans.
+
+**Course** Validated two source-only readings over 32 additional scans, added an eight-scan source check and compared selected new SZD readings with the frozen human-confirmed text. Bound the Hersch B/C candidate selection and tested scoped return on Hersch 1060/8 and SZD 143/161. See [calibration extension](evidence/terra-wave-2026-11-28/extension.md).
+
+**Status** Scan intake and replay checks passed. The interpretable results cover selected text regions and layout descriptions. Independent evaluation labels and an unexposed C document remain open.
+
+**Next steps**
+
+1. Fix common region scope for the prospective Hersch B/C comparison and confirm the reference independently.
+2. Use the validated intake and staged return with further reviewed corrections.
+
 ### 2026-11-28 Session 114: calibrate Terra against fixed image excerpts
 
 **Occasion** The operator commissioned experiments before scaling the image review.
@@ -144,26 +159,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Evaluate a version-bound receipt from scan through correction, review and delivery on one case.
 2. Resolve the reference readings and editorial scope before the prospective comparison.
 
-### 2026-11-28 Session 110: count documented provenance across the Hersch corpus
-
-**Occasion** The operator asked for a corpus overview of the methods, corrections and recorded checks.
-
-**Goal** Show how many pages, annotations and workflow events have an identifiable processing or review record.
-
-**Course** Counted retained page artifacts and deduplicated correction records by document and page per model. Compared saved correction outputs with their available Mistral baseline. Counted entity roles in the preview and the separate agent pilot, and status histories in the per-object manifests. The statistical view checks physical page counts against rendered scan keys, aggregates saved artifacts per document in Pandas and plots coverage, paired OCR text distance and the distribution of entity review marks in Matplotlib.
-
-**Decisions** Keep documented pages, text differences, entity roles and workflow events as separate counting units. The current correction files establish differences from their available OCR counterparts. Their counts do not measure correction accuracy or the number of provider calls. The paired OCR view uses Gemini B and Claude C on the same saved Mistral pages. It divides character edit distance by the longer whitespace-normalized Markdown string.
-
-**Status** The aggregate JSON and plot in `output/audits/provenienz-2026-11-28/` were read back through the local server. The source inventory contains 286 PDFs and 285 delivery TEI files. The two named OCR post-correction models have 2,030 and 382 unique page records, respectively. Of the saved comparable outputs, 725 and 241 pages have textual differences from their OCR counterparts. Preview roles comprise 6,084 matcher marks and 482 additional agent review roles. The manifests record three changes on one object. The plot and the reusable calculation remain in the ignored output directory. The statistical view in its statistik subdirectory covers 4,152 PDF pages, with a paired OCR subset of 173 pages from 11 documents. The CSV totals, unique page keys, distance bounds, figure files and localhost responses were checked. Three independent GPT-6.1 Terra readers inspected the five frozen facsimiles. On the newspaper scan, all three chose the same article whose visible byline names a different author. All withheld attribution on an explicitly scoped second look. This is a regression case for target selection. Simulated page, document and OCR-gap draws at equal page budget quantified differences in coverage against saved artifacts. The logged observations, input hashes and simulation draws are under the local terra-pilot audit directory. The companion korpus directory plots the cumulative PDF-length distributions by document and page, the delivered documents by Masterfile publication form and language, and per-page Mistral word tokens against Docling regions. Physical page counts, catalogue totals and the three figures were checked. The follow-up under the local null-layout audit directory inspects all 11 scans with at least 100 OCR word tokens and no Docling regions. Eight show only bleed-through with OCR text retained word-for-word after normalization. The other three are the blank-marked 1520/130, the documented partial Gemini Vision transcription of 1520/70 with 20 literal gap markers, and the plate on 720/6 with its caption retained from Gemini B. All 47 delivered zone rectangles match Gemini re-detection coordinates, including those on the blank-marked scan. The audit uses physical scan links, file hashes, normalized text matches and the E96 record rather than inferring a historical model from an output directory name. The four local delivery files match their web mirrors by hash. The expanded audit in the local null-layout-erweitert directory reconciles all 132 zero-Docling-region scans by facsimile link and includes the 46 scans with OCR word tokens as hash-checked images. All 20 scans at 10 or more tokens received visual assessment. Fifteen have unsupported delivery text, seven of them below the earlier cutoff of 100. Document 810 scans 5 and 6 demonstrate a duplicated passage from mirrored bleed-through. At 2880/4 the visible work text is retained. The 26 images below 10 tokens are available for inspection and remain outside the detailed verdict count. The project metrics audit profiles the delivered corpus, groups stage coverage by layout, measures OCR tokenization sensitivity, counts TEI structures and register targets, and relates Matcher coverage to the historical reference audits. The 6,084 GND annotations target 170 current register IDs in the entity preview. The agent review role applies to 482 of those annotations. Both TEI streams pass RelaxNG validation and the preview preserves the full delivery text in every paired document. Verified results and the document and cross-tab exports are in the local projektmetriken audit directory. The quality follow-up fixed physical scan mapping in the blank-text audit and the blank marker and added a similar-neighbour signal. The current corpus audit retains 39 layout review candidates and prioritises the confirmed duplicates at 810/6 and 1520/136. An isolated run clears only 810/6, preserves the text on the other 63 scans and passes RelaxNG and repeatability checks. The paired OCR panel and the full-corpus OCR-to-TEI text-match panel retain their distinct denominators and scope in the local qualitaetsfortschritt audit directory. The subsequent image-assisted OCR pilot uses two source-only GPT-6.1 Terra readings and one image-assisted correction on three diagnostic scans. On 1060/8 it confirms that joining the line-broken word already transcribed correctly by Mistral repairs one delivery difference. The isolated candidate passes RelaxNG. The shared OCR loader rejects two observed failure forms, a language refusal and leaked prompt envelope. A sweep of the saved selectable correction files flags 1060/7 and 1060/8, and both fall back to Mistral in the absence of a higher-priority correction. Evidence, alternate readings, score and input hashes are in the local bild-ocr-pilot directory.
-
-**Next steps** Any estimate of how often corrections actually entered delivery requires a version-bound comparison of the consumed inputs and the delivered TEI.
-
-## Compact Archive (Sessions 1 to 109)
+## Compact Archive (Sessions 1 to 110)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 110, 2026-11-28. Audited local provenance, correction variants, entity evidence and the scope of paired comparisons.
 
 - Session 109, 2026-11-28. Staged a Hersch editor return against the hashed entity preview and retained unresolved inherited pointers.
 
@@ -332,15 +335,29 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 109
+## Archive: full entries of sessions 69 to 110
 
-The full entries of sessions 69 to 109, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 110, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 110: count documented provenance across the Hersch corpus
+
+**Occasion** The operator asked for a corpus overview of the methods, corrections and recorded checks.
+
+**Goal** Show how many pages, annotations and workflow events have an identifiable processing or review record.
+
+**Course** Counted retained page artifacts and deduplicated correction records by document and page per model. Compared saved correction outputs with their available Mistral baseline. Counted entity roles in the preview and the separate agent pilot, and status histories in the per-object manifests. The statistical view checks physical page counts against rendered scan keys, aggregates saved artifacts per document in Pandas and plots coverage, paired OCR text distance and the distribution of entity review marks in Matplotlib.
+
+**Decisions** Keep documented pages, text differences, entity roles and workflow events as separate counting units. The current correction files establish differences from their available OCR counterparts. Their counts do not measure correction accuracy or the number of provider calls. The paired OCR view uses Gemini B and Claude C on the same saved Mistral pages. It divides character edit distance by the longer whitespace-normalized Markdown string.
+
+**Status** The aggregate JSON and plot in `output/audits/provenienz-2026-11-28/` were read back through the local server. The source inventory contains 286 PDFs and 285 delivery TEI files. The two named OCR post-correction models have 2,030 and 382 unique page records, respectively. Of the saved comparable outputs, 725 and 241 pages have textual differences from their OCR counterparts. Preview roles comprise 6,084 matcher marks and 482 additional agent review roles. The manifests record three changes on one object. The plot and the reusable calculation remain in the ignored output directory. The statistical view in its statistik subdirectory covers 4,152 PDF pages, with a paired OCR subset of 173 pages from 11 documents. The CSV totals, unique page keys, distance bounds, figure files and localhost responses were checked. Three independent GPT-6.1 Terra readers inspected the five frozen facsimiles. On the newspaper scan, all three chose the same article whose visible byline names a different author. All withheld attribution on an explicitly scoped second look. This is a regression case for target selection. Simulated page, document and OCR-gap draws at equal page budget quantified differences in coverage against saved artifacts. The logged observations, input hashes and simulation draws are under the local terra-pilot audit directory. The companion korpus directory plots the cumulative PDF-length distributions by document and page, the delivered documents by Masterfile publication form and language, and per-page Mistral word tokens against Docling regions. Physical page counts, catalogue totals and the three figures were checked. The follow-up under the local null-layout audit directory inspects all 11 scans with at least 100 OCR word tokens and no Docling regions. Eight show only bleed-through with OCR text retained word-for-word after normalization. The other three are the blank-marked 1520/130, the documented partial Gemini Vision transcription of 1520/70 with 20 literal gap markers, and the plate on 720/6 with its caption retained from Gemini B. All 47 delivered zone rectangles match Gemini re-detection coordinates, including those on the blank-marked scan. The audit uses physical scan links, file hashes, normalized text matches and the E96 record rather than inferring a historical model from an output directory name. The four local delivery files match their web mirrors by hash. The expanded audit in the local null-layout-erweitert directory reconciles all 132 zero-Docling-region scans by facsimile link and includes the 46 scans with OCR word tokens as hash-checked images. All 20 scans at 10 or more tokens received visual assessment. Fifteen have unsupported delivery text, seven of them below the earlier cutoff of 100. Document 810 scans 5 and 6 demonstrate a duplicated passage from mirrored bleed-through. At 2880/4 the visible work text is retained. The 26 images below 10 tokens are available for inspection and remain outside the detailed verdict count. The project metrics audit profiles the delivered corpus, groups stage coverage by layout, measures OCR tokenization sensitivity, counts TEI structures and register targets, and relates Matcher coverage to the historical reference audits. The 6,084 GND annotations target 170 current register IDs in the entity preview. The agent review role applies to 482 of those annotations. Both TEI streams pass RelaxNG validation and the preview preserves the full delivery text in every paired document. Verified results and the document and cross-tab exports are in the local projektmetriken audit directory. The quality follow-up fixed physical scan mapping in the blank-text audit and the blank marker and added a similar-neighbour signal. The current corpus audit retains 39 layout review candidates and prioritises the confirmed duplicates at 810/6 and 1520/136. An isolated run clears only 810/6, preserves the text on the other 63 scans and passes RelaxNG and repeatability checks. The paired OCR panel and the full-corpus OCR-to-TEI text-match panel retain their distinct denominators and scope in the local qualitaetsfortschritt audit directory. The subsequent image-assisted OCR pilot uses two source-only GPT-6.1 Terra readings and one image-assisted correction on three diagnostic scans. On 1060/8 it confirms that joining the line-broken word already transcribed correctly by Mistral repairs one delivery difference. The isolated candidate passes RelaxNG. The shared OCR loader rejects two observed failure forms, a language refusal and leaked prompt envelope. A sweep of the saved selectable correction files flags 1060/7 and 1060/8, and both fall back to Mistral in the absence of a higher-priority correction. Evidence, alternate readings, score and input hashes are in the local bild-ocr-pilot directory.
+
+**Next steps** Any estimate of how often corrections actually entered delivery requires a version-bound comparison of the consumed inputs and the delivered TEI.
 
 ### 2026-11-28 Session 109: stage a Hersch editor return
 

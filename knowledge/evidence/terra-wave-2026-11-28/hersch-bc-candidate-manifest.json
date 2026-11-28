@@ -1,0 +1,425 @@
+{
+  "created": "2026-11-28",
+  "status": "prospective_candidate_freeze",
+  "git_baseline": "46fb3eab7f8a3e1230343e2b2aed1d3a1978c1c1",
+  "protocol": "protocol.md",
+  "catalogue": {
+    "path": "data/doc_metadata.json",
+    "sha256": "1f1b76d9aebbd297b684497db963c8d321768fd28b0b9c38378c4b23cb722201",
+    "bytes": 128885
+  },
+  "corpus_audit": {
+    "local_filename": "hersch-corpus-readiness.json",
+    "sha256": "e0a1c1b30ce8d49b631edc15dd255b5c569c31d5325bab2df191be70308a6647"
+  },
+  "exposure_screen": {
+    "checked_records": [
+      {
+        "path": "knowledge/evidence/side-paired-2026-11-28/manifest.json",
+        "sha256": "ffa30d7146f7466898443b4e955849291a042cd12a115607fc23a72ddeb12488",
+        "bytes": 14544
+      },
+      {
+        "path": "knowledge/evidence/side-reference-2026-11-28/manifest.json",
+        "sha256": "9490e92e6a397a19b595fc7e6a5f52b93a71796f1805c0b074585cb121bd6b45",
+        "bytes": 39694
+      },
+      {
+        "path": "knowledge/evidence/terra-wave-2026-11-28/calibration.md",
+        "sha256": "87d5b05cd045aed610a2f0fad9b629cb34ea0e7f01cf9609ca44113caf65e7db",
+        "bytes": 4586
+      },
+      {
+        "path": "output/audits/body_note_verdicts.json",
+        "sha256": "e3e2866a94228fc8bab5e8569ce131b386b2138d662ffbb60253dc59b5bd2355",
+        "bytes": 8691
+      },
+      {
+        "path": "output/audits/stability_pilot.json",
+        "sha256": "bcfb01513fecd212d47be68e128440a4baee55dbf70df38b6c264197f432a1b5",
+        "bytes": 1687
+      },
+      {
+        "path": "output/audits/pb_number_audit.json",
+        "sha256": "053c223dc554879c9dd362482c78ffecbe7a47299aecfa21e221d6a84ab70db6",
+        "bytes": 486030
+      },
+      {
+        "path": "output/audits/text_repairs/report.json",
+        "sha256": "0d107cf39ea394fe429599f54eb39a26b567a3a83e4d52a4e50a349eb801ff9e",
+        "bytes": 2788
+      },
+      {
+        "path": "data/entities/mention_verdicts.json",
+        "sha256": "12d7f439aaa7695d771de913abd56d335446d3e8d43150a529a90dc359d5e3f5",
+        "bytes": 475526
+      },
+      {
+        "path": "output/audits/fp_hunt/risk_ranking.json",
+        "sha256": "638c6374ac8b3a8a3ca2d667b27151af15508147a6b15b5d5fe60c9586820b7e",
+        "bytes": 3083333
+      },
+      {
+        "path": "output/audits/decision_evidence/decision2_generic_work_titles.json",
+        "sha256": "f55d18ea11bd62f259e3d26993639fffdf8c1ec674d713c8c207193fcad87e1e",
+        "bytes": 138143
+      },
+      {
+        "path": "output/audits/eval_sample/precision_cases.json",
+        "sha256": "28e8b3a2fff56dae69f4967760cbb73c1b54f814e0f2abdd5160aba3b15e957b",
+        "bytes": 152411
+      },
+      {
+        "path": "output/audits/eval_sample/recall_pages.json",
+        "sha256": "0231d9029a53c0ccd00f1815935e1ea013bbb6968300177103e43e958a78e120",
+        "bytes": 7616
+      },
+      {
+        "path": "output/audits/eval_sample_2026-08-13/precision_cases.json",
+        "sha256": "60e02dd97d483c280b29ee95d97866848e659c9deeed154b8dde7fe243725069",
+        "bytes": 151308
+      },
+      {
+        "path": "output/audits/eval_sample_2026-08-13/recall_pages.json",
+        "sha256": "0231d9029a53c0ccd00f1815935e1ea013bbb6968300177103e43e958a78e120",
+        "bytes": 7616
+      },
+      {
+        "path": "output/audits/eval_sample_2026-08-21/precision_cases.json",
+        "sha256": "75d743b95e4fa76c09f518d9983166684b357e9e095df0add5e2550a60bf137d",
+        "bytes": 150139
+      },
+      {
+        "path": "output/audits/eval_sample_2026-08-21/recall_pages.json",
+        "sha256": "0231d9029a53c0ccd00f1815935e1ea013bbb6968300177103e43e958a78e120",
+        "bytes": 7616
+      }
+    ],
+    "historical_reference_documents": [
+      "30",
+      "40",
+      "90",
+      "100",
+      "130",
+      "290",
+      "300",
+      "560",
+      "570",
+      "580",
+      "760",
+      "830",
+      "890",
+      "1060",
+      "1180",
+      "1330",
+      "1410",
+      "1440",
+      "1520",
+      "1910",
+      "2310",
+      "2530",
+      "2635",
+      "3020",
+      "3040"
+    ],
+    "excluded_calibration_documents": [
+      "2910",
+      "1460",
+      "2330",
+      "270"
+    ],
+    "excluded_extension_documents": [
+      "2710",
+      "120",
+      "1850",
+      "750",
+      "1220",
+      "890",
+      "1020",
+      "2800",
+      "330",
+      "110",
+      "490",
+      "1830",
+      "1290",
+      "1580",
+      "1770",
+      "1740"
+    ],
+    "missing_records": [
+      "output/audits/fp_hunt/verdicts/"
+    ],
+    "c_document_prior_evidence": {
+      "document": "1810",
+      "scan": 28,
+      "kind": "automatic entity work-title excerpt"
+    },
+    "strict_c_slot": "unfilled"
+  },
+  "pages": [
+    {
+      "case_id": "hersch-1430-4",
+      "document": "1430",
+      "pdf_page": 4,
+      "layout_type": "B",
+      "catalogue_language": "deu",
+      "reference_status": "paired_candidate",
+      "reference_labels": null,
+      "facs_anchor": "#facs_4",
+      "source": {
+        "image": {
+          "path": "docs/images/1430/1430_p004.png",
+          "sha256": "a2402dc9f9df3ee7a74a494a21ebbfc7127a0f0ffdd8db4ffd342c191c468d0f",
+          "bytes": 1871804
+        },
+        "width": 1241,
+        "height": 1755,
+        "pdf": {
+          "path": "data/source/pdf/1430.pdf",
+          "sha256": "c9a4288ab012cfac72252e54fee64ac1b7cfd0a7f22d6253aa09e45d8f1821a9",
+          "bytes": 6301731
+        }
+      },
+      "baseline": {
+        "mistral_ocr": {
+          "path": "output/mistral_results/1430_p4.md",
+          "sha256": "b11db444c668fcbec09eb679edb2e428f0d6c0d7fd89f6b659fda6af750fe72e",
+          "bytes": 5862
+        },
+        "docling_layout": {
+          "path": "output/layout/1430/1430_p004_layout.json",
+          "sha256": "5079d03bc2a70224680287f23f3ecaa027c6a0347c9355a649b705ce0c231e72",
+          "bytes": 3516
+        },
+        "delivered_tei": {
+          "path": "output/tei_final/1430_final.xml",
+          "sha256": "cde7fb06fb1c7d98027a9426eb92e6d633edf6ff0bb4db632b80eb8448be1b55",
+          "bytes": 53928
+        }
+      },
+      "mechanical_page_signals": [
+        "reading_order_robust"
+      ],
+      "image_only_scope": "Two text columns and internal headings."
+    },
+    {
+      "case_id": "hersch-1840-3",
+      "document": "1840",
+      "pdf_page": 3,
+      "layout_type": "B",
+      "catalogue_language": "deu",
+      "reference_status": "paired_candidate",
+      "reference_labels": null,
+      "facs_anchor": "#facs_3",
+      "source": {
+        "image": {
+          "path": "docs/images/1840/1840_p003.png",
+          "sha256": "f40aee20a5db681557275bfa07427a2faf4f51b9cec2ba112e3a9fdaa2687b29",
+          "bytes": 982839
+        },
+        "width": 1045,
+        "height": 745,
+        "pdf": {
+          "path": "data/source/pdf/1840.pdf",
+          "sha256": "4e9c5cdc5c271a8da5b92381f28e9c308140404d92ee1f8f4ba7dfac8af77e48",
+          "bytes": 1318626
+        }
+      },
+      "baseline": {
+        "mistral_ocr": {
+          "path": "output/mistral_results/1840_p3.md",
+          "sha256": "4b7a032d93895e1faf64f1037f1128dcf0ed8534eff827d6b2c194f7ec7c7657",
+          "bytes": 6890
+        },
+        "docling_layout": {
+          "path": "output/layout/1840/1840_p003_layout.json",
+          "sha256": "2fb269286b848f0f251f75113c8d5256bce03fcbb1d8b45e7175660d4495a7b1",
+          "bytes": 1921
+        },
+        "delivered_tei": {
+          "path": "output/tei_final/1840_final.xml",
+          "sha256": "6cbd29e101733e2cab593fadb01f4dc4d96c5d29a57944fa25d0d4bbc568a169",
+          "bytes": 30147
+        }
+      },
+      "mechanical_page_signals": [
+        "reading_order_fragil"
+      ],
+      "image_only_scope": "A facing-page spread within one physical scan."
+    },
+    {
+      "case_id": "hersch-2170-2",
+      "document": "2170",
+      "pdf_page": 2,
+      "layout_type": "B",
+      "catalogue_language": "fra",
+      "reference_status": "paired_candidate",
+      "reference_labels": null,
+      "facs_anchor": "#facs_2",
+      "source": {
+        "image": {
+          "path": "docs/images/2170/2170_p002.png",
+          "sha256": "60d50004171447e7fa7151c0a5c3674344387449fee18f16aebe56a920c7e3ef",
+          "bytes": 1796086
+        },
+        "width": 1241,
+        "height": 1226,
+        "pdf": {
+          "path": "data/source/pdf/2170.pdf",
+          "sha256": "b2f9df1c464561e0daf89cadbabdfe4697e0778772d267a1d4c56115aa7549da",
+          "bytes": 2523700
+        }
+      },
+      "baseline": {
+        "mistral_ocr": {
+          "path": "output/mistral_results/2170_p2.md",
+          "sha256": "1239fb13760e7707aba31053ab981986a13675713d2f047894a8a4eb0221cfba",
+          "bytes": 1618
+        },
+        "docling_layout": {
+          "path": "output/layout/2170/2170_p002_layout.json",
+          "sha256": "a9e4f5ecdf0645f3ac30bdc0a0fc07041a97cbca6c303fe4cd30ffefedf0577f",
+          "bytes": 2039
+        },
+        "delivered_tei": {
+          "path": "output/tei_final/2170_final.xml",
+          "sha256": "f18f8b0755139edb725e628ca13f65c7d9dd38b4321d8b7e00a56541dc761eb8",
+          "bytes": 9398
+        }
+      },
+      "mechanical_page_signals": [
+        "reading_order_robust"
+      ],
+      "image_only_scope": "Photograph, caption, three text columns and a byline."
+    },
+    {
+      "case_id": "hersch-3220-4",
+      "document": "3220",
+      "pdf_page": 4,
+      "layout_type": "B",
+      "catalogue_language": "fra/deu",
+      "reference_status": "paired_candidate",
+      "reference_labels": null,
+      "facs_anchor": "#facs_4",
+      "source": {
+        "image": {
+          "path": "docs/images/3220/3220_p004.png",
+          "sha256": "e1c1c8a7a576ce760ebf6a6fd7d88e28d04ed76e11214e12bfa66e572fb03027",
+          "bytes": 725838
+        },
+        "width": 1065,
+        "height": 765,
+        "pdf": {
+          "path": "data/source/pdf/3220.pdf",
+          "sha256": "c7a6aba4c0e85f32191e6cf70f942a25f73860e65230a44aebdb75635e7da0b2",
+          "bytes": 4249449
+        }
+      },
+      "baseline": {
+        "mistral_ocr": {
+          "path": "output/mistral_results/3220_p4.md",
+          "sha256": "687fc93ae5939388c48d02d4aea455ab95206de3c39c414699444accd3641f06",
+          "bytes": 5188
+        },
+        "docling_layout": {
+          "path": "output/layout/3220/3220_p004_layout.json",
+          "sha256": "6f6b220c148c837664d1b45b06a4af6a495d5e776c5a79239ca1494521f00943",
+          "bytes": 1408
+        },
+        "delivered_tei": {
+          "path": "output/tei_final/3220_final.xml",
+          "sha256": "f66afb4442c0ce818834e3aa0ab8dcb1b5e44704352cf7980d13a01432deb73e",
+          "bytes": 30897
+        }
+      },
+      "mechanical_page_signals": [],
+      "image_only_scope": "A facing-page spread within one physical scan."
+    },
+    {
+      "case_id": "hersch-1810-9",
+      "document": "1810",
+      "pdf_page": 9,
+      "layout_type": "C",
+      "catalogue_language": "fra",
+      "reference_status": "conditional_prior_entity_excerpt",
+      "reference_labels": null,
+      "facs_anchor": "#facs_9",
+      "source": {
+        "image": {
+          "path": "docs/images/1810/1810_p009.png",
+          "sha256": "8d0ef4f24c7aba24330b4ed7522ce0404a6a681d1ac1d1ed52bfbd06f6f1aac6",
+          "bytes": 1219830
+        },
+        "width": 854,
+        "height": 1271,
+        "pdf": {
+          "path": "data/source/pdf/1810.pdf",
+          "sha256": "e37e4b9117915f8126eb100f32d917ebe244aafd018712bed1a4614a31bb416b",
+          "bytes": 11962953
+        }
+      },
+      "baseline": {
+        "mistral_ocr": {
+          "path": "output/mistral_results/1810_p9.md",
+          "sha256": "d8cba7d1a144d211ffcb163b04f0c52b0ee882c5f08604ad838c522eb791fd81",
+          "bytes": 1591
+        },
+        "docling_layout": {
+          "path": "output/layout/1810/1810_p009_layout.json",
+          "sha256": "687a69b13ee6e63abab046bc1139608acbda3295e649c5cc08229f71279ee4ea",
+          "bytes": 1750
+        },
+        "delivered_tei": {
+          "path": "output/tei_final/1810_final.xml",
+          "sha256": "f92ef894afbec81e6a26dced7dbd20413d444d4c9b3e353788c56c2f067110b8",
+          "bytes": 125017
+        }
+      },
+      "mechanical_page_signals": [],
+      "image_only_scope": "Single-column prose, photograph and separate caption."
+    },
+    {
+      "case_id": "hersch-1810-17",
+      "document": "1810",
+      "pdf_page": 17,
+      "layout_type": "C",
+      "catalogue_language": "fra",
+      "reference_status": "conditional_prior_entity_excerpt",
+      "reference_labels": null,
+      "facs_anchor": "#facs_17",
+      "source": {
+        "image": {
+          "path": "docs/images/1810/1810_p017.png",
+          "sha256": "3a9422ede7b33be9d23bee7b6cadf43e4fac8476cce48148f3c3c450e025ced0",
+          "bytes": 1364068
+        },
+        "width": 854,
+        "height": 1271,
+        "pdf": {
+          "path": "data/source/pdf/1810.pdf",
+          "sha256": "e37e4b9117915f8126eb100f32d917ebe244aafd018712bed1a4614a31bb416b",
+          "bytes": 11962953
+        }
+      },
+      "baseline": {
+        "mistral_ocr": {
+          "path": "output/mistral_results/1810_p17.md",
+          "sha256": "588c95a31878c545f1a652a913db23dc94409d6b49d01fd2e7da6d2fef6e4f61",
+          "bytes": 2870
+        },
+        "docling_layout": {
+          "path": "output/layout/1810/1810_p017_layout.json",
+          "sha256": "8c91b3150ba8aa2ea1f07c33f943e21180cd9a32867a03b7d76c4bce950776ad",
+          "bytes": 2931
+        },
+        "delivered_tei": {
+          "path": "output/tei_final/1810_final.xml",
+          "sha256": "f92ef894afbec81e6a26dced7dbd20413d444d4c9b3e353788c56c2f067110b8",
+          "bytes": 125017
+        }
+      },
+      "mechanical_page_signals": [],
+      "image_only_scope": "Single-column prose and two internal headings."
+    }
+  ]
+}
