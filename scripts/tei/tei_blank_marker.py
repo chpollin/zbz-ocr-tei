@@ -2,8 +2,8 @@
 
 Liest `output/tei_final/{doc}_manifest.json` und behandelt jede sichere Leerseite
 (class=blank, review=false) in `output/tei_final/{doc}_final.xml` so:
-  - `type="blank"` an das zugehoerige `<pb>` (Seite = sequenzielle pb-Position, 1-basiert,
-    identisch zum Mirror-Splitter in generate_edition_data.py),
+  - `type="blank"` an die ueber Faksimiles verknuepften `<pb>` des physischen Scans.
+    TEI ohne Faksimileblock nutzt weiter die 1-basierte pb-Position.
   - der Seiten-Body wird GELEERT: alle `<p>`/`<head>` der Seite werden entfernt, dadurch
     leer gewordene `<div>` eingeklappt; strukturelle (unbalancierte) `<div>`/`</div>`-Grenzen
     bleiben erhalten. Eine bestaetigte Leerseite traegt danach nur noch den Marker.
@@ -26,6 +26,7 @@ import re
 
 from scripts.config import OUTPUT_DIR, TEI_FINAL_DIR
 from scripts.core.pb_split import BODY_INNER_RE, iter_page_spans
+from scripts.edition.generate_edition_data import physical_scan_numbers
 from scripts.tei.marker_common import backup_and_write
 
 FINAL_DIR = TEI_FINAL_DIR
@@ -100,29 +101,32 @@ def project_doc(doc_id, blank_pages, dry_run):
     body_inner = body_match.group(1)
     spans = iter_page_spans(body_inner)
 
-    # Konsistenzpruefung: genug pb fuer die hoechste Leerseite?
-    if blank_pages and max(blank_pages) > len(spans):
-        report["error"] = (f"pb-Anzahl {len(spans)} < hoechste Leerseite "
-                           f"{max(blank_pages)} (Pagination-Drift?)")
-        return report
-
+    bindings = physical_scan_numbers(raw, str(doc_id))
+    if bindings is None:
+        bindings = {s.page: s.page for s in spans}
     blank_set = set(blank_pages)
+    missing = sorted(blank_set.difference(bindings.values()))
+    if missing:
+        report["error"] = f"Leere Scans ohne TEI-Zuordnung: {missing} (Pagination-Drift?)"
+        return report
     out = body_inner[: spans[0].pb_start] if spans else body_inner
 
     for span in spans:
-        page = span.page
+        page = bindings.get(span.page)
         pb_tag = span.pb_tag
         chunk = body_inner[span.content_start:span.content_end]
 
         if page in blank_set:
             pb_tag, typed = add_type_blank(pb_tag)
-            if typed:
+            if typed and page not in report["typed"]:
                 report["typed"].append(page)
             chunk, removed, residual = clean_chunk(chunk)
             if removed:
-                report["removed"][page] = removed
+                report["removed"].setdefault(page, []).extend(removed)
             if residual:
-                report["residual"][page] = residual
+                report["residual"][page] = " ".join(
+                    filter(None, (report["residual"].get(page), residual))
+                )
 
         out += pb_tag + chunk
 

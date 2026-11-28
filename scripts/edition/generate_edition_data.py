@@ -27,7 +27,7 @@ import re
 import shutil
 from datetime import datetime
 from itertools import pairwise
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 from scripts.config import (
     DOC_METADATA_PATH,
@@ -141,6 +141,20 @@ def build_facs_map(final_text: str) -> dict:
         if img:
             out[page] = img
     return out
+
+
+def physical_scan_numbers(final_text: str, doc_id: str) -> dict[int, int] | None:
+    """Return TEI positions bound to physical scans, or None for legacy TEI."""
+    images = build_facs_map(final_text)
+    if not images and "<facsimile" not in final_text:
+        return None
+    pattern = re.compile(rf"{re.escape(doc_id)}_p(\d+)\.(?:png|jpe?g)", re.IGNORECASE)
+    scans = {}
+    for position, image in images.items():
+        match = pattern.fullmatch(PurePosixPath(image).name)
+        if match is not None:
+            scans[position] = int(match[1])
+    return scans
 
 
 def write_facs_map(doc_dir: Path, doc_id: str, final_text: str) -> bool:

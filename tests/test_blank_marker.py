@@ -210,3 +210,27 @@ def test_add_type_blank_leaves_an_existing_type_alone():
     """The idempotence guard sits in add_type_blank: an existing @type is never overwritten."""
     tag = '<pb facs="#facs_2" n="2" type="blank" />'
     assert tei_blank_marker.add_type_blank(tag) == (tag, False)
+
+
+def test_marker_binds_the_manifest_scan_after_a_skipped_cover(final_dir):
+    path = final_dir / f"{DOC_ID}_final.xml"
+    text = FINAL_XML.replace('facs="#facs_1"', 'facs="#facs_3"') \
+        .replace('facs="#facs_2"', 'facs="#facs_4"')
+    text = text.replace(
+        "<text>",
+        "<facsimile>"
+        f'<surface xml:id="facs_3"><graphic url="{DOC_ID}_p003.png"/></surface>'
+        f'<surface xml:id="facs_4"><graphic url="{DOC_ID}_p004.png"/></surface>'
+        "</facsimile><text>",
+        1,
+    )
+    path.write_text(text, encoding="utf-8")
+
+    unmapped = tei_blank_marker.project_doc(DOC_ID, [2], dry_run=False)
+    assert unmapped["error"] and path.read_text(encoding="utf-8") == text
+    repaired = tei_blank_marker.project_doc(DOC_ID, [4], dry_run=False)
+    result = path.read_text(encoding="utf-8")
+    assert repaired["ok"] and repaired["typed"] == [4]
+    assert 'facs="#facs_4" n="2" type="blank"' in result
+    assert "Un paragraphe de la premiere page." in result
+    assert "Reste d'OCR" not in result

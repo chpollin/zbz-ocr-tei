@@ -284,3 +284,34 @@ def test_inspect_page_returns_the_full_picture_for_one_page(corpus):
 
     missing = bta.inspect_page("10", 99, corpus["tei_dir"], corpus["mirror_dir"])
     assert missing["in_tei"] is False
+
+
+def test_layout_candidates_follow_scan_links_across_a_skipped_cover_and_split_page(tmp_path):
+    tei_dir = tmp_path / "tei"
+    layout_dir = tmp_path / "layout"
+    tei_dir.mkdir()
+    overlap = "Die freie Welt beruht auf Festigkeit und Selbstverstaendnis ihrer Partnerlaender."
+    body = (
+        f'<pb n="3" facs="#facs_5"/><p>{overlap}</p>'
+        '<pb n="4" facs="#facs_6"/><p>Die freie Welt beruht auf Festigkeit</p>'
+        '<pb n="5" facs="#facs_6"/><p>und Selbstverstaendnis ihrer Partnerlaender.</p>'
+        '<pb n="6" facs="#unresolved"/><p>Missing link stays separate.</p>'
+    )
+    surfaces = (
+        '<facsimile><surface xml:id="facs_5"><graphic url="810_p005.png"/></surface>'
+        '<surface xml:id="facs_6"><graphic url="810_p006.png"/></surface></facsimile>'
+    )
+    (tei_dir / "810_final.xml").write_text(
+        tei_doc(body).replace("<text>", surfaces + "<text>", 1), encoding="utf-8"
+    )
+    for scan in (5, 6, 7):
+        _write_layout(layout_dir, "810", scan, 0 if scan != 5 else 2)
+
+    out = bta.audit_document("810", tei_dir, layout_dir)
+    assert out["page_binding"] == "facsimile"
+    assert out["unresolved_tei_positions"] == [4]
+    assert out["layout_pages_missing_in_tei"] == [7]
+    assert [(f["page"], f["snippet"]) for f in out["findings"]] == [(6, overlap)]
+    assert out["findings"][0]["similar_neighbor"] == {"page": 5, "word_overlap": 1.0}
+    assert bta.inspect_page("810", 6, tei_dir, layout_dir)["snippet"] == overlap
+    assert not bta.inspect_page("810", 7, tei_dir, layout_dir)["in_tei"]

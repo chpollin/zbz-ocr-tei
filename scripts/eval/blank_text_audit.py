@@ -20,13 +20,15 @@ Zwei Leer-Signale, weil eines allein den Anlassfall nicht sieht:
      blank fuehrt. Das Layout-Signal ist von der OCR unabhaengig und faengt genau den Fall
      halluzinierter Text auf leerer Vorlage.
 
-Die Seitenzahl ist die sequenzielle <pb>-Position (NICHT @n), segmentiert ueber
-scripts/core/pb_split.iter_page_spans -- dieselbe Regel wie Mirror-Splitter und Blank-Marker.
+Die Textsegmente folgen der <pb>-Reihenfolge. Faksimile-Verweise ordnen sie den
+physischen Scans von Manifest und Layout zu. Sequenz ist die Altformat-Reserve
+fuer TEI ohne Faksimileblock. Aehnlicher Nachbartext ist ein Pruefhinweis.
 
 Aufruf:
     python -m scripts.eval.blank_text_audit                  # Korpus-Audit + JSON
     python -m scripts.eval.blank_text_audit --dir PFAD       # alternatives TEI-Verzeichnis
     python -m scripts.eval.blank_text_audit --page 1520:130  # eine Seite im Detail
+    python -m scripts.eval.blank_text_audit --layout-dir output/layout --out PATH
 """
 import argparse
 import html
@@ -34,8 +36,11 @@ import json
 import re
 from pathlib import Path
 
+from rapidfuzz.distance import LCSseq
+
 from scripts.config import DOCS_DIR, TEI_FINAL_DIR
 from scripts.core.pb_split import BODY_INNER_RE, iter_page_spans
+from scripts.edition.generate_edition_data import physical_scan_numbers
 from scripts.eval.audit_common import (
     ascii_only,
     facsimile_path,
@@ -53,6 +58,8 @@ MIRROR_PAGES_DIR = DOCS_DIR / "data" / "pages"
 EMPTY_MAX_CHARS = 20
 SUBSTANTIAL_MIN_CHARS = 200
 SNIPPET_CHARS = 150
+NEIGHBOR_MIN_WORDS = 10
+NEIGHBOR_MIN_OVERLAP = 0.80
 
 # Anlassfaelle der Entity-Evaluation; im Report als benannte Bodenproben mitgefuehrt.
 GROUND_CASES = (("1520", 130), ("900", 2))
@@ -95,6 +102,40 @@ def page_texts(tei_text: str) -> dict:
     if not spans:
         return {1: strip_markup(body_inner)}
     return {s.page: strip_markup(body_inner[s.content_start:s.content_end]) for s in spans}
+
+
+def _scan_texts(tei_text: str, doc_id: str, segments: dict[int, str]) -> tuple[dict[int, str], str, list[int]]:
+    bindings = physical_scan_numbers(tei_text, doc_id)
+    if bindings is None:
+        return segments, "sequence_fallback", []
+
+    scans: dict[int, list[str]] = {}
+    unresolved = []
+    for position, text in segments.items():
+        scan = bindings.get(position)
+        if scan is None:
+            unresolved.append(position)
+            continue
+        scans.setdefault(scan, []).append(text)
+    return {scan: " ".join(parts).strip() for scan, parts in scans.items()}, "facsimile", unresolved
+
+
+def _similar_neighbor(texts: dict[int, str], page: int) -> dict | None:
+    words = re.findall(r"[^\W\d_]+", texts[page].casefold())
+    if len(words) < NEIGHBOR_MIN_WORDS:
+        return None
+    best = None
+    best_score = NEIGHBOR_MIN_OVERLAP
+    for offset in (-1, 1, -2, 2):
+        other_page = page + offset
+        other_words = re.findall(r"[^\W\d_]+", texts.get(other_page, "").casefold())
+        if len(other_words) < NEIGHBOR_MIN_WORDS:
+            continue
+        score = LCSseq.normalized_similarity(words, other_words)
+        if score >= NEIGHBOR_MIN_OVERLAP and (best is None or score > best_score):
+            best_score = score
+            best = {"page": other_page, "word_overlap": round(score, 4)}
+    return best
 
 
 def manifest_blank_pages(manifest) -> list:
@@ -168,6 +209,9 @@ def audit_document(doc_id, tei_dir, mirror_dir=MIRROR_PAGES_DIR) -> dict:
         "findings": [],
         "blank_pages_missing_in_tei": [],
         "non_blank_empty_pages": [],
+        "page_binding": None,
+        "unresolved_tei_positions": [],
+        "layout_pages_missing_in_tei": [],
         "error": None,
     }
     try:
@@ -176,9 +220,12 @@ def audit_document(doc_id, tei_dir, mirror_dir=MIRROR_PAGES_DIR) -> dict:
         report["error"] = str(exc)
         return report
 
-    texts = page_texts(tei_text)
-    report["pages_in_tei"] = len(texts)
-    if not texts:
+    segments = page_texts(tei_text)
+    texts, basis, unresolved = _scan_texts(tei_text, str(doc_id), segments)
+    report["page_binding"] = basis
+    report["unresolved_tei_positions"] = unresolved
+    report["pages_in_tei"] = len(segments)
+    if not segments:
         report["error"] = "kein <body>"
 
     manifest = _load_json(tei_dir / f"{doc_id}_manifest.json")
@@ -197,12 +244,19 @@ def audit_document(doc_id, tei_dir, mirror_dir=MIRROR_PAGES_DIR) -> dict:
             report["findings"].append(_finding(doc_id, page, text, "manifest"))
 
     for page in layout_zero_pages(doc_id, mirror_dir):
-        if page in blank_set or page not in texts:
+        if page in blank_set:
+            continue
+        if page not in texts:
+            report["layout_pages_missing_in_tei"].append(page)
             continue
         text = texts[page]
         if classify(len(text)) == "empty":
             continue
-        report["findings"].append(_finding(doc_id, page, text, "layout", docling_regions=0))
+        finding = _finding(doc_id, page, text, "layout", docling_regions=0)
+        neighbor = _similar_neighbor(texts, page)
+        if neighbor is not None:
+            finding["similar_neighbor"] = neighbor
+        report["findings"].append(finding)
 
     report["non_blank_empty_pages"] = sorted(
         p for p, t in texts.items() if p not in blank_set and len(t) <= EMPTY_MAX_CHARS
@@ -234,6 +288,11 @@ def audit_corpus(tei_dir=TEI_FINAL_DIR, mirror_dir=MIRROR_PAGES_DIR) -> dict:
         "non_blank_empty_pages": sum(len(r["non_blank_empty_pages"]) for r in docs.values()),
         "docs_with_findings": sum(1 for r in docs.values() if r["findings"]),
         "docs_without_manifest": sum(1 for r in docs.values() if not r["manifest_found"]),
+        "unresolved_tei_positions": sum(len(r["unresolved_tei_positions"]) for r in docs.values()),
+        "layout_pages_missing_in_tei": sum(len(r["layout_pages_missing_in_tei"]) for r in docs.values()),
+        "findings_with_similar_neighbor": sum(
+            "similar_neighbor" in f for r in docs.values() for f in r["findings"]
+        ),
     }
     return {
         "tei_dir": str(tei_dir),
@@ -264,6 +323,7 @@ def inspect_page(doc_id, page, tei_dir=TEI_FINAL_DIR, mirror_dir=MIRROR_PAGES_DI
         "page": page,
         "manifest_found": (tei_dir / f"{doc_id}_manifest.json").exists(),
         "manifest_blank": blank,
+        "page_binding": None,
         "docling_regions": regions,
         "in_tei": False,
         "chars": 0,
@@ -275,12 +335,16 @@ def inspect_page(doc_id, page, tei_dir=TEI_FINAL_DIR, mirror_dir=MIRROR_PAGES_DI
         tei_text = (tei_dir / f"{doc_id}_final.xml").read_text(encoding="utf-8", errors="replace")
     except OSError:
         return info
-    texts = page_texts(tei_text)
+    texts, basis, _ = _scan_texts(tei_text, str(doc_id), page_texts(tei_text))
+    info["page_binding"] = basis
     if page not in texts:
         return info
     text = texts[page]
     info.update({"in_tei": True, "chars": len(text), "class": classify(len(text)),
                  "snippet": text[:SNIPPET_CHARS]})
+    neighbor = _similar_neighbor(texts, page) if regions == 0 else None
+    if neighbor is not None:
+        info["similar_neighbor"] = neighbor
     return info
 
 
@@ -291,6 +355,7 @@ def build_payload(summary: dict, ground_cases=GROUND_CASES, tei_dir=None, mirror
     documents = {}
     for doc_id, r in summary["docs"].items():
         if not (r["findings"] or r["non_blank_empty_pages"] or r["blank_pages_missing_in_tei"]
+                or r["unresolved_tei_positions"] or r["layout_pages_missing_in_tei"]
                 or r["error"]):
             continue
         documents[doc_id] = {
@@ -299,6 +364,9 @@ def build_payload(summary: dict, ground_cases=GROUND_CASES, tei_dir=None, mirror
             "findings": r["findings"],
             "blank_pages_missing_in_tei": r["blank_pages_missing_in_tei"],
             "non_blank_empty_pages": r["non_blank_empty_pages"],
+            "page_binding": r["page_binding"],
+            "unresolved_tei_positions": r["unresolved_tei_positions"],
+            "layout_pages_missing_in_tei": r["layout_pages_missing_in_tei"],
             "error": r["error"],
         }
     cases = [inspect_page(d, p, tei_dir, mirror_dir) for d, p in ground_cases
@@ -309,6 +377,10 @@ def build_payload(summary: dict, ground_cases=GROUND_CASES, tei_dir=None, mirror
         "thresholds": {
             "empty_max_chars": EMPTY_MAX_CHARS,
             "substantial_min_chars": SUBSTANTIAL_MIN_CHARS,
+        },
+        "neighbor_signal": {
+            "min_word_overlap": NEIGHBOR_MIN_OVERLAP,
+            "min_words": NEIGHBOR_MIN_WORDS,
         },
         "total_docs": summary["total_docs"],
         "corpus_totals": summary["totals"],
@@ -334,6 +406,9 @@ def _print_summary(summary, payload):
           f"  (in {t['docs_with_findings']} Dok)")
     print(f"  Inverssignal: Seiten ohne Text, nicht als blank gefuehrt: "
           f"{t['non_blank_empty_pages']}")
+    print(f"  Layout-Befunde mit aehnlichem Nachbarscan: {t['findings_with_similar_neighbor']}")
+    print(f"  Layout-Scans ohne TEI-Zuordnung: {t['layout_pages_missing_in_tei']}")
+    print(f"  TEI-Abschnitte ohne Scan-Zuordnung: {t['unresolved_tei_positions']}")
     if t["docs_without_manifest"]:
         print(f"  Dokumente ohne Manifest:             {t['docs_without_manifest']}")
     if summary["errors"]:
@@ -369,22 +444,30 @@ def main():
     parser.add_argument("--dir", help="Alternatives TEI-Verzeichnis (Default tei_final)")
     parser.add_argument("--page", type=_parse_page_arg,
                         help="Nur eine Seite im Detail zeigen, Format DOC:SEITE")
+    parser.add_argument("--layout-dir", type=Path, default=MIRROR_PAGES_DIR,
+                        help="Docling layout directory (default: edition mirror)")
+    parser.add_argument("--out", type=Path, help="Write a separate JSON snapshot")
     args = parser.parse_args()
     tei_dir = Path(args.dir) if args.dir else TEI_FINAL_DIR
 
     if args.page:
         doc_id, page = args.page
-        info = inspect_page(doc_id, page, tei_dir)
+        info = inspect_page(doc_id, page, tei_dir, args.layout_dir)
         for key in ("doc_id", "page", "manifest_found", "manifest_blank", "docling_regions",
-                    "in_tei", "chars", "class", "facsimile"):
+                    "in_tei", "chars", "class", "facsimile", "page_binding"):
             print(f"  {key:<16} {info[key]}")
         print(f"  snippet          {ascii_only(info['snippet'])}")
+        if "similar_neighbor" in info:
+            print(f"  similar_neighbor {info['similar_neighbor']}")
         return
 
-    summary = audit_corpus(tei_dir)
-    payload = build_payload(summary, tei_dir=tei_dir)
+    summary = audit_corpus(tei_dir, args.layout_dir)
+    payload = build_payload(summary, tei_dir=tei_dir, mirror_dir=args.layout_dir)
     _print_summary(summary, payload)
-    write_audit_report("blank_text_audit", payload)
+    if args.out:
+        args.out.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    else:
+        write_audit_report("blank_text_audit", payload)
 
 
 if __name__ == "__main__":
