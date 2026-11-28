@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 109: stage a Hersch editor return
+
+**Occasion** The Hersch editor could import pipeline TEI and download edited XML. The pipeline had no receiving step.
+
+**Goal** Receive a local working copy against its identified entity preview and preserve the existing delivery state.
+
+**Course** The [return command](workflow.md#stage-a-return-from-hersch-teicrafter) stages the exact returned bytes and technical receipt in an isolated output stream. Regression checks cover source drift, conflicts, retries and XML guards. The trial on document 100 used a role explicitly marked as a technical test and preserved the source, delivery and manifest bytes. Its receipt records the unresolved facsimile targets already present in the preview.
+
+**Status** The technical return succeeded with the editorial status unassessed.
+
+**Next steps**
+
+1. Resolve the recorded inherited facsimile references before an editorial release.
+2. Establish who authorizes incorporation into the delivery and how the resulting status is recorded.
+
 ### 2026-11-28 Session 108: evaluate the delivery by document and scan
 
 **Occasion** The research iteration required corpus-level evidence of technical and editorial quality.
@@ -149,32 +164,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 2. Bind the editorial-verification role to a named editor account in the curation tool before that role is emitted.
 3. Decide with ZBZ whether `@resp` and `@source` enter delivery, then release the existing M7 stock-write gate separately.
 
-### 2026-08-21 Session 104: running-head detection rebuilt on repetition, audit ground truth corrected (E130)
-
-**Occasion** The adjudication wave of this day left four defects in tier 1, three of them from a running-head detector that missed genuine page apparatus and demoted genuine bylines at the same time.
-
-**Goal** The detector suppresses the three apparatus cases while the opening-page bylines that E105 and E108 keep in scope stay marked, its audit measures against a ground truth that reflects the adjudication reasons, and the open work of the session is closed and documented.
-
-**Course** Rebuilt `running_heads.py` on pure repetition without any assumption about position, segmenting the whole page, accepting a form that stands alone on at least three pages and covers a floor share of the document, adding an alternation rule for a verso and recto pair, and releasing occurrences through four exemptions whose weight an ablation confirmed; `entity_matcher.py` stayed untouched, since the `head_spans` contract holds. Found and corrected a measurement defect in `running_head_audit.py`, whose ground truth counted ten negative reasons as apparatus. Confirmed eight cases at the facsimile. Closed the session afterwards with a refactor pass over the E129 verdict-store changes, five simplifications applied, a duplicated digest helper consolidated into `scripts/eval/audit_common.py`, and README.md and CLAUDE.md brought to the code.
-
-**Decisions**
-- E130: detection by pure repetition with four occurrence-level exemptions, and the audit ground truth read through the `running head:` tag where a wave carries it; rejected a rule bound to the page position, which cannot see a running foot or a head the reading order spliced into a sentence, and rejected the keyword reading of the verdict reason, which counted ten negative cases as positive.
-- The `<speaker>` label the generator synthesised on page 1 of document 1440 stays out of scope, because removing it changes the delivered text and is therefore an operator repair; the verdict guard keeps its exit 1 while that mark stands (E130).
-- The digest helper duplicated across two audits lives in `scripts/eval/audit_common.py` as `text_digests`; the alternative of leaving both copies keeps two definitions of the same fingerprint in the evidence chain (no register entry).
-
-**Status** `ruff check scripts tests` clean and 2440 tests passed. The verdict guard fell from four violations of class `still_tier1` to one, document 1440 page 1, with documents 3190, 2880 and 3070 reported as `demoted` and zero violations on the 2026-08-12 wave and on both recall waves. Audit recall on adjudicated apparatus marks rose from 24 of 28 to 27 of 28, false alarms among the other correct marks fell from 2 of 550 to 1 of 550, and convention precision moved from 0.9867 with an interval of 0.9733 to 0.9967 to 0.9966 with an interval of 0.9899 to 1.0; in the corpus scan tier 1 fell from 6090 to 6084 and tier 2 rose from 3125 to 3131 at an unchanged 9215 candidates. Six false statements in README.md and CLAUDE.md were corrected. Code, tests, documentation and the two root documents stand in the working tree uncommitted, together with the E129 documentation of session 103.
-
-**Next steps**
-1. Repair the synthesised speaker label on page 1 of document 1440 in the text layer, operator-gated, then rerun the verdict guard.
-2. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
-3. Operator decisions of the plan block in [decisions.md](decisions.md), namely the CLAUDE.md subtraction, `uv lock`, and O8, O13 and O27 with ZBZ.
-
-## Compact Archive (Sessions 1 to 103)
+## Compact Archive (Sessions 1 to 104)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### August 2026: GND entity layer
+
+- Session 104, 2026-08-21. Rebuilt running-head detection and corrected the apparatus audit ground truth (E130).
 
 - Session 103, 2026-08-21. Redrew the adjudicated population and retained verdicts per snapshot (E129).
 
@@ -329,15 +326,35 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 103
+## Archive: full entries of sessions 69 to 104
 
-The full entries of sessions 69 to 103, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 104, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-08-21 Session 104: running-head detection rebuilt on repetition, audit ground truth corrected (E130)
+
+**Occasion** The adjudication wave of this day left four defects in tier 1, three of them from a running-head detector that missed genuine page apparatus and demoted genuine bylines at the same time.
+
+**Goal** The detector suppresses the three apparatus cases while the opening-page bylines that E105 and E108 keep in scope stay marked, its audit measures against a ground truth that reflects the adjudication reasons, and the open work of the session is closed and documented.
+
+**Course** Rebuilt `running_heads.py` on pure repetition without any assumption about position, segmenting the whole page, accepting a form that stands alone on at least three pages and covers a floor share of the document, adding an alternation rule for a verso and recto pair, and releasing occurrences through four exemptions whose weight an ablation confirmed; `entity_matcher.py` stayed untouched, since the `head_spans` contract holds. Found and corrected a measurement defect in `running_head_audit.py`, whose ground truth counted ten negative reasons as apparatus. Confirmed eight cases at the facsimile. Closed the session afterwards with a refactor pass over the E129 verdict-store changes, five simplifications applied, a duplicated digest helper consolidated into `scripts/eval/audit_common.py`, and README.md and CLAUDE.md brought to the code.
+
+**Decisions**
+- E130: detection by pure repetition with four occurrence-level exemptions, and the audit ground truth read through the `running head:` tag where a wave carries it; rejected a rule bound to the page position, which cannot see a running foot or a head the reading order spliced into a sentence, and rejected the keyword reading of the verdict reason, which counted ten negative cases as positive.
+- The `<speaker>` label the generator synthesised on page 1 of document 1440 stays out of scope, because removing it changes the delivered text and is therefore an operator repair; the verdict guard keeps its exit 1 while that mark stands (E130).
+- The digest helper duplicated across two audits lives in `scripts/eval/audit_common.py` as `text_digests`; the alternative of leaving both copies keeps two definitions of the same fingerprint in the evidence chain (no register entry).
+
+**Status** `ruff check scripts tests` clean and 2440 tests passed. The verdict guard fell from four violations of class `still_tier1` to one, document 1440 page 1, with documents 3190, 2880 and 3070 reported as `demoted` and zero violations on the 2026-08-12 wave and on both recall waves. Audit recall on adjudicated apparatus marks rose from 24 of 28 to 27 of 28, false alarms among the other correct marks fell from 2 of 550 to 1 of 550, and convention precision moved from 0.9867 with an interval of 0.9733 to 0.9967 to 0.9966 with an interval of 0.9899 to 1.0; in the corpus scan tier 1 fell from 6090 to 6084 and tier 2 rose from 3125 to 3131 at an unchanged 9215 candidates. Six false statements in README.md and CLAUDE.md were corrected. Code, tests, documentation and the two root documents stand in the working tree uncommitted, together with the E129 documentation of session 103.
+
+**Next steps**
+1. Repair the synthesised speaker label on page 1 of document 1440 in the text layer, operator-gated, then rerun the verdict guard.
+2. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
+3. Operator decisions of the plan block in [decisions.md](decisions.md), namely the CLAUDE.md subtraction, `uv lock`, and O8, O13 and O27 with ZBZ.
 
 ### 2026-08-21 Session 103: population redraw adjudicated, verdict store multi-snapshot (E129)
 

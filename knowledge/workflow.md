@@ -491,6 +491,31 @@ A direct TEI-XML edit therefore replaces the source of truth as a whole, and a l
 steps after a save is planned in [decisions.md](decisions.md), plan section, round-trip
 wrapper.
 
+### Stage a Return from hersch-teiCrafter
+
+The local return stream accepts an exported Hersch TEI working copy and its
+original entity-preview SHA-256 from the editor's import record. Run it from the
+pipeline repository:
+
+```bash
+python -m scripts.tei.tei_editor_return --doc 100 --working-copy PATH --source-sha256 HASH --purpose technical-test
+```
+
+Use `editorial-handoff` for an editor's actual submission. Both purposes preserve the
+file byte for byte with a receipt in `output/tei_editor_returns/<purpose>/<docID>/`.
+The receipt records the source, returned file and schema hashes. The tool checks
+the document identifier, XML IDs, project Relax NG, the unchanged facsimile and
+page sequence, and the declared `@resp` roles. New unresolved `@facs` pointers
+are rejected. Historical unresolved pointers still present are listed in the receipt
+by page, element and target. An identical retry returns the existing receipt.
+A different return to the same document slot is a conflict and requires separate
+operator handling.
+
+The receipt records the editorial status as `not-assessed`. The return stream
+leaves the entity preview, delivered TEI, stream manifest and publication mirror
+untouched. Applying a returned file to delivery and determining a review status
+require an editorial decision outside this command.
+
 ### Round Trip from User Edit to Regenerated TEI
 
 Complete procedure when a user has corrected a layout region:
