@@ -409,14 +409,9 @@ def validate_tei_file(tei_path: Path) -> dict:
 
     # 1. XML parsen (einmal, fuer alle Checks)
     if not HAS_LXML:
-        try:
-            import xml.etree.ElementTree as ET
-            ET.parse(str(tei_path))
-        except ET.ParseError as e:
-            result["valid"] = False
-            result["errors"].append({"line": 0, "message": f"XML Parse Error: {e}"})
-            return result
-        # Ohne lxml: nur Wellformedness, keine weiteren Checks
+        result["valid"] = False
+        result["schema_errors"] = 1
+        result["errors"].append({"line": 0, "message": "RelaxNG validation requires lxml"})
         return result
 
     try:
@@ -433,12 +428,14 @@ def validate_tei_file(tei_path: Path) -> dict:
 
     # 2. RelaxNG-Schema
     schema_path = ensure_schema()
-    if schema_path and schema_path.exists():
+    if schema_path and schema_path.is_file():
         schema_errors = validate_relaxng(tei_path, schema_path)
-        result["schema_errors"] = len(schema_errors)
-        result["errors"].extend(schema_errors)
-        if schema_errors:
-            result["valid"] = False
+    else:
+        schema_errors = [{"line": 0, "message": "Required project schema unavailable"}]
+    result["schema_errors"] = len(schema_errors)
+    result["errors"].extend(schema_errors)
+    if schema_errors:
+        result["valid"] = False
 
     # 3. Projekt-Regeln + Warnings (auf bereits geparstem Tree)
     project_errors, quality_warnings = _check_project_rules(root)

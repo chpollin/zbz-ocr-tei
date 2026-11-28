@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 108: evaluate the delivery by document and scan
+
+**Occasion** The research iteration required corpus-level evidence of technical and editorial quality.
+
+**Goal** Identify what can be measured at each stage and test the checks against physical pages.
+
+**Course** The teams evaluated OCR, layout and TEI against the saved delivery, added negative controls and traced an unresolved footnote to a main-text sentence on two scans. See [verification](verification.md#local-delivery-evaluation).
+
+**Status** The offline audits ran. The paired human reference and improved-model comparison remain open.
+
+**Next steps**
+
+1. Confirm the transcription scope and layout reference on the frozen scans.
+2. Compare the candidate configurations against the sealed reference.
+
 ### 2026-11-28 Session 107: freeze the SIDE comparison pages
 
 **Occasion** The operator commissioned the page freeze and first-reading preparation.
@@ -154,31 +169,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 2. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
 3. Operator decisions of the plan block in [decisions.md](decisions.md), namely the CLAUDE.md subtraction, `uv lock`, and O8, O13 and O27 with ZBZ.
 
-### 2026-08-21 Session 103: population redraw adjudicated, verdict store multi-snapshot (E129)
-
-**Occasion** Every published entity figure still belonged to the 2026-08-12 snapshot while E119 and E128 had widened the mark population, and the plan puts the redraw before further rule work.
-
-**Goal** A fresh stratified draw over the current population is adjudicated at the facsimile, the judgments bind in the verdict store beside the earlier wave, and precision and recall describe the population the delivery carries.
-
-**Course** Drew the sample with seed 42 over the post-E128 corpus scan, froze the scan and the catalog beside it, and wrote a wave-specific protocol that resolves the facsimile through the E114 sidecar and holds the page-apparatus convention of E105 and E108. Nine agents adjudicated six precision ranges and two recall page sets, one delivered the blind second judgment over every sixth case; every verdict file was verified against disk before aggregation. Two recall records with transliterated umlauts in their surface were corrected first. `build_mention_verdicts` gained `--sample-dir`, so the store carries both waves and a rebuild replaces one wave only; guard, overview, preview and running-head audit read it per wave.
-
-**Decisions**
-- E129: redraw over the post-E128 population adjudicated, verdict store made multi-snapshot; rejected adjudicating the frozen 2026-08-13 draw as it stood, which predates E128 and would leave the speaker-initials stratum unmeasured, and rejected a supplementary draw over the new strata alone, which gives no single rate for the whole population.
-- The four adjudicated defects are text-layer repairs and stay open as such, so the verdict guard keeps its exit 1; no matcher rule follows from them (no register entry).
-
-**Status** Precision 0.9867 over 300 decidable cases with a percentile interval of 0.9733 to 0.9967, against 0.9522 recomputed for the 2026-08-12 wave; agreement 50 of 50 on the doubly judged cases; recall coverage 0.952 and auto hit-rate 0.603 over 40 pages against 0.552 and 0.299; the store at 600 marks and 130 recall mentions over two waves with the earlier records byte-identical to their committed state; the guard at zero violations except the four `still_tier1` defects of the new precision wave; documentation in this commit.
-
-**Next steps**
-1. Repair the three page-apparatus defects (documents 3190, 2880, 3070) and the synthesised speaker label (1440) in the text layer, operator-gated, then rerun the guard.
-2. Decide whether the running-head detector is widened or replaced, since it misses the apparatus behind those defects and demotes opening-page bylines that E105 and E108 place in scope.
-3. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
-
-## Compact Archive (Sessions 1 to 102)
+## Compact Archive (Sessions 1 to 103)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### August 2026: GND entity layer
+
+- Session 103, 2026-08-21. Redrew the adjudicated population and retained verdicts per snapshot (E129).
 
 - Session 102, 2026-08-21. Resolved speaker initials in interviews (E128).
 
@@ -331,15 +329,34 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 102
+## Archive: full entries of sessions 69 to 103
 
-The full entries of sessions 69 to 102, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 103, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-08-21 Session 103: population redraw adjudicated, verdict store multi-snapshot (E129)
+
+**Occasion** Every published entity figure still belonged to the 2026-08-12 snapshot while E119 and E128 had widened the mark population, and the plan puts the redraw before further rule work.
+
+**Goal** A fresh stratified draw over the current population is adjudicated at the facsimile, the judgments bind in the verdict store beside the earlier wave, and precision and recall describe the population the delivery carries.
+
+**Course** Drew the sample with seed 42 over the post-E128 corpus scan, froze the scan and the catalog beside it, and wrote a wave-specific protocol that resolves the facsimile through the E114 sidecar and holds the page-apparatus convention of E105 and E108. Nine agents adjudicated six precision ranges and two recall page sets, one delivered the blind second judgment over every sixth case; every verdict file was verified against disk before aggregation. Two recall records with transliterated umlauts in their surface were corrected first. `build_mention_verdicts` gained `--sample-dir`, so the store carries both waves and a rebuild replaces one wave only; guard, overview, preview and running-head audit read it per wave.
+
+**Decisions**
+- E129: redraw over the post-E128 population adjudicated, verdict store made multi-snapshot; rejected adjudicating the frozen 2026-08-13 draw as it stood, which predates E128 and would leave the speaker-initials stratum unmeasured, and rejected a supplementary draw over the new strata alone, which gives no single rate for the whole population.
+- The four adjudicated defects are text-layer repairs and stay open as such, so the verdict guard keeps its exit 1; no matcher rule follows from them (no register entry).
+
+**Status** Precision 0.9867 over 300 decidable cases with a percentile interval of 0.9733 to 0.9967, against 0.9522 recomputed for the 2026-08-12 wave; agreement 50 of 50 on the doubly judged cases; recall coverage 0.952 and auto hit-rate 0.603 over 40 pages against 0.552 and 0.299; the store at 600 marks and 130 recall mentions over two waves with the earlier records byte-identical to their committed state; the guard at zero violations except the four `still_tier1` defects of the new precision wave; documentation in this commit.
+
+**Next steps**
+1. Repair the three page-apparatus defects (documents 3190, 2880, 3070) and the synthesised speaker label (1440) in the text layer, operator-gated, then rerun the guard.
+2. Decide whether the running-head detector is widened or replaced, since it misses the apparatus behind those defects and demotes opening-page bylines that E105 and E108 place in scope.
+3. Lexicon shape audit (`entity_lexicon_audit.py`) as the next plan item before the frozen-rules gold benchmark.
 
 ### 2026-08-21 Session 102: speaker initials in interviews resolved to tier 1 (E128)
 
