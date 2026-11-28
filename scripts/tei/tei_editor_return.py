@@ -186,7 +186,7 @@ def stage_return(
     receipt_bytes = (json.dumps(receipt, indent=2) + "\n").encode()
 
     stream.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=stream, prefix=f".{doc_id}-") as temporary:
+    with TemporaryDirectory(dir=stream.parent, prefix=f".{doc_id}-") as temporary:
         package = Path(temporary) / doc_id
         package.mkdir()
         (package / "returned.tei.xml").write_bytes(returned_bytes)
