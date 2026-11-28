@@ -84,6 +84,21 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-28 Session 114: calibrate Terra against fixed image excerpts
+
+**Occasion** The operator commissioned experiments before scaling the image review.
+
+**Goal** Measure selected text differences, layout order and a change in the context supplied to the model.
+
+**Course** Collected three source-only readings on eight scans and a baseline-visible reading on four. Compared aligned text excerpts, used the existing layout scorer for a known Hersch case, and repeated the calculation. See [Terra calibration](evidence/terra-wave-2026-11-28/calibration.md).
+
+**Status** The report was reproduced byte for byte. A handwriting excerpt remains unscorable against the preliminary reference. The wave proposal remains pending the remaining calibration and the independent evaluation reference.
+
+**Next steps**
+
+1. Expand the comparison across unexposed documents, handwriting and Hersch layout types B and C.
+2. Freeze independent reference regions and validate the conversion of result records before larger returns.
+
 ### 2026-11-28 Session 113: plan the Terra facsimile review wave
 
 **Occasion** The operator requested an executable plan for parallel transcription and layout review.
@@ -143,27 +158,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 **Next steps** Any estimate of how often corrections actually entered delivery requires a version-bound comparison of the consumed inputs and the delivered TEI.
 
-### 2026-11-28 Session 109: stage a Hersch editor return
-
-**Occasion** The Hersch editor could import pipeline TEI and download edited XML. The pipeline had no receiving step.
-
-**Goal** Receive a local working copy against its identified entity preview and preserve the existing delivery state.
-
-**Course** The [return command](workflow.md#stage-a-return-from-hersch-teicrafter) stages the exact returned bytes and technical receipt in an isolated output stream. Regression checks cover source drift, conflicts, retries and XML guards. The trial on document 100 used a role explicitly marked as a technical test and preserved the source, delivery and manifest bytes. Its receipt records the unresolved facsimile targets already present in the preview.
-
-**Status** The technical return succeeded with the editorial status unassessed.
-
-**Next steps**
-
-1. Resolve the recorded inherited facsimile references before an editorial release.
-2. Establish who authorizes incorporation into the delivery and how the resulting status is recorded.
-
-## Compact Archive (Sessions 1 to 108)
+## Compact Archive (Sessions 1 to 109)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 109, 2026-11-28. Staged a Hersch editor return against the hashed entity preview and retained unresolved inherited pointers.
 
 - Session 108, 2026-11-28. Evaluated delivery by scan, exercised negative controls and traced a footnote candidate to main text.
 
@@ -330,15 +332,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 108
+## Archive: full entries of sessions 69 to 109
 
-The full entries of sessions 69 to 108, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 109, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 109: stage a Hersch editor return
+
+**Occasion** The Hersch editor could import pipeline TEI and download edited XML. The pipeline had no receiving step.
+
+**Goal** Receive a local working copy against its identified entity preview and preserve the existing delivery state.
+
+**Course** The [return command](workflow.md#stage-a-return-from-hersch-teicrafter) stages the exact returned bytes and technical receipt in an isolated output stream. Regression checks cover source drift, conflicts, retries and XML guards. The trial on document 100 used a role explicitly marked as a technical test and preserved the source, delivery and manifest bytes. Its receipt records the unresolved facsimile targets already present in the preview.
+
+**Status** The technical return succeeded with the editorial status unassessed.
+
+**Next steps**
+
+1. Resolve the recorded inherited facsimile references before an editorial release.
+2. Establish who authorizes incorporation into the delivery and how the resulting status is recorded.
 
 ### 2026-11-28 Session 108: evaluate the delivery by document and scan
 

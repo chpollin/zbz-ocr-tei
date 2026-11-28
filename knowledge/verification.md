@@ -1154,3 +1154,5 @@ Pass proposals through the [staged return](workflow.md#stage-a-return-from-hersc
 ### Proposed Terra review wave
 
 The dated [review protocol](evidence/terra-wave-2026-11-28/protocol.md) specifies two independent image readings, comparison review, a separate reference, the proposed page record and the Hersch and SZD return checks. It is the proposed design for an initial wave. The frozen SIDE evidence above retains its original scope.
+
+The [eight-scan calibration](evidence/terra-wave-2026-11-28/calibration.md) records the first aligned text and layout comparisons and their limits.
