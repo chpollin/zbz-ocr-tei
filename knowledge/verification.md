@@ -1151,6 +1151,10 @@ The report selects reproducible control scans from documents and pages without t
 
 Pass proposals through the [staged return](workflow.md#stage-a-return-from-hersch-teicrafter), then re-read the exact staged bytes and sidecar. Check schema, pointers, the preserved facsimile and unchanged content outside the intended locus. A hash conflict, broken provenance link or absent evidence produces a blocked case. Count staged and reused items as the same case on repeated runs. For transcription evaluation on a reference sample, keep scan and transcription scope fixed and compare page-level character error, omissions and regressions before and after the intervention. Report layout, annotation and editorial acceptance as separate outcomes.
 
+### Diagnostic facsimile review round
+
+The [round dated 29 November 2026](evidence/facsimile-round-2026-11-29.md) binds a small Hersch and SZD selection, separate image readings and tested TEI returns to their frozen inputs.
+
 ### Proposed Terra review wave
 
 The dated [review protocol](evidence/terra-wave-2026-11-28/protocol.md) specifies two independent image readings, comparison review, a separate reference, the proposed page record and the Hersch and SZD return checks. It is the proposed design for an initial wave. The frozen SIDE evidence above retains its original scope.

@@ -84,6 +84,18 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-29 Session 118: run the first joint facsimile review
+
+**Occasion** The operator requested a bounded review round with flagged scans, controls and traceable TEI candidates.
+
+**Goal** Check the same physical scans in the image, OCR or HTR, layout and TEI, and stage the supported corrections.
+
+**Course** Froze four scans per project before inspection and obtained a separate image-only reading. Compared the saved outputs, corrected three Hersch scans in isolated working copies and exercised two SZD staged returns. See the [dated evidence record](evidence/facsimile-round-2026-11-29.md).
+
+**Status** Five candidates passed schema and bounded-return checks. The first run and its replay identify identical candidate bytes. The frozen delivery files were preserved. The candidate states remain technically checked and editorially open.
+
+**Next steps** Review the staged candidates for adoption and decide the treatment of the SZD control's running head and folio.
+
 ### 2026-11-28 Session 117: verify Hersch reference readiness
 
 **Occasion** The operator asked to complete the executable work for the prospective comparison.
@@ -141,27 +153,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Expand the comparison across unexposed documents, handwriting and Hersch layout types B and C.
 2. Freeze independent reference regions and validate the conversion of result records before larger returns.
 
-### 2026-11-28 Session 113: plan the Terra facsimile review wave
-
-**Occasion** The operator requested an executable plan for parallel transcription and layout review.
-
-**Goal** Specify the assignments, result records, evaluation and TEI staging before starting a new wave.
-
-**Course** Compared the existing paired reference design, the corpus audit and both return routes. Recorded the prompts, proposed sampling and evidence contract in the [review protocol](evidence/terra-wave-2026-11-28/protocol.md).
-
-**Status** The design is a proposal. The packer, result validator, conversion and prospective reference labels remain to be checked on the calibration scans.
-
-**Next steps**
-
-1. Freeze the corpus and document partitions and record any missing strata.
-2. Validate the page result and TEI staging workflow with a small calibration run.
-
-## Compact Archive (Sessions 1 to 112)
+## Compact Archive (Sessions 1 to 113)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 113, 2026-11-28. Recorded the proposed Terra facsimile review protocol, assignments and TEI evidence contract.
 
 - Session 112, 2026-11-28. Audited 286 PDFs and 4,152 physical scans, including 285 schema-valid deliveries and one missing delivery, and tested evidence-preserving batch returns.
 
@@ -336,15 +335,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 112
+## Archive: full entries of sessions 69 to 113
 
-The full entries of sessions 69 to 112, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 113, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 113: plan the Terra facsimile review wave
+
+**Occasion** The operator requested an executable plan for parallel transcription and layout review.
+
+**Goal** Specify the assignments, result records, evaluation and TEI staging before starting a new wave.
+
+**Course** Compared the existing paired reference design, the corpus audit and both return routes. Recorded the prompts, proposed sampling and evidence contract in the [review protocol](evidence/terra-wave-2026-11-28/protocol.md).
+
+**Status** The design is a proposal. The packer, result validator, conversion and prospective reference labels remain to be checked on the calibration scans.
+
+**Next steps**
+
+1. Freeze the corpus and document partitions and record any missing strata.
+2. Validate the page result and TEI staging workflow with a small calibration run.
 
 ### 2026-11-28 Session 112: audit the corpus and stage correction batches
 
