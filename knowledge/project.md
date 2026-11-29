@@ -668,9 +668,8 @@ At the handover step `tei_status_marker.py` projects the per-stream workflow his
 the manifest into the `<revisionDesc>` as `<change>` entries (E66) and removes the stale
 entries of the abolished agent screening. The status vocabulary and its semantics are
 owned by [workflow.md](workflow.md), section Workflow Status per Stream. `unverifiziert`
-is the handover default and states that the pipeline produced the stream deterministically
-and that no human has released it. The neutral default follows from the pipeline producing
-OCR, layout and TEI for every document, so the value describes the delivery state (E67).
+is the handover default for an available stream before human verification (E67).
+The projection into the TEI is deterministic. Output coverage is recorded separately.
 
 #### Transkribus
 

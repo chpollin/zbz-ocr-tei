@@ -324,9 +324,8 @@ the UI translates the display labels only.
 | `verifiziert` | human-checked and released, edition-ready | green |
 
 Red stays reserved for a future explicit problem or reject status. The default
-is neutral because the pipeline produces OCR, layout and TEI deterministically
-for every document, so "present, unverified" describes a handover state and
-raises no alarm (E67). Status is set in the viewer via the status pills in the
+describes the handover of an existing stream before human verification (E67).
+Status is set in the viewer via the status pills in the
 document bar (OCR, Layout, TEI, and Entities wherever an entity preview exists);
 a click cycles forward through the three values. The editor identity (initials)
 sits as a chip next to the Save button and goes into the manifest history

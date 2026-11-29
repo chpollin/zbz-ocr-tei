@@ -46,6 +46,8 @@ function (Vorlage Report 0.2, German). It is a dated snapshot, lives with the st
 under `docs/` and stands outside the ten. Its measured values come from
 `docs/data/cer_statistics.json`.
 
+The dated [facsimile case record for Hersch 2820/5](evidence/hersch-2820-5-facsimile-2026-11-29.md) links the geometry correction to its delivery and layout versions.
+
 ## Reading paths
 
 Each path names the documents to read for one task, in the order they are needed.

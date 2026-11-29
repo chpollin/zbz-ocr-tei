@@ -14,7 +14,7 @@ status: active
 language: en
 version: 1.0
 created: 2026-01-29
-updated: 2026-11-28
+updated: 2026-11-29
 authors: [Christopher Pollin]
 related: [decisions, index]
 ---
@@ -84,6 +84,16 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-11-29 Session 119: repair the facsimile alignment in Hersch 2820
+
+**Occasion** SIDE reconciliation found a schemavalid delivery that referred outside its facsimile.
+
+**Goal** Verify the affected rectangles on scan 5 and carry their correction into the delivery and mirror.
+
+**Course** Matched the title and the four body paragraphs to the image, repaired two percentage boxes in the Gemini layout and regenerated the document mirror. See the [dated case record](evidence/hersch-2820-5-facsimile-2026-11-29.md).
+
+**Status** The five references resolve inside the scan. The corrected delivery passed the project schema. The repair changes geometry only.
+
 ### 2026-11-29 Session 118: run the first joint facsimile review
 
 **Occasion** The operator requested a bounded review round with flagged scans, controls and traceable TEI candidates.
@@ -138,27 +148,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Fix common region scope for the prospective Hersch B/C comparison and confirm the reference independently.
 2. Use the validated intake and staged return with further reviewed corrections.
 
-### 2026-11-28 Session 114: calibrate Terra against fixed image excerpts
-
-**Occasion** The operator commissioned experiments before scaling the image review.
-
-**Goal** Measure selected text differences, layout order and a change in the context supplied to the model.
-
-**Course** Collected three source-only readings on eight scans and a baseline-visible reading on four. Compared aligned text excerpts, used the existing layout scorer for a known Hersch case, and repeated the calculation. See [Terra calibration](evidence/terra-wave-2026-11-28/calibration.md).
-
-**Status** The report was reproduced byte for byte. A handwriting excerpt remains unscorable against the preliminary reference. The wave proposal remains pending the remaining calibration and the independent evaluation reference.
-
-**Next steps**
-
-1. Expand the comparison across unexposed documents, handwriting and Hersch layout types B and C.
-2. Freeze independent reference regions and validate the conversion of result records before larger returns.
-
-## Compact Archive (Sessions 1 to 113)
+## Compact Archive (Sessions 1 to 114)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
+
+- Session 114, 2026-11-28. Calibrated Terra on fixed image excerpts and reproduced the paired measures.
 
 - Session 113, 2026-11-28. Recorded the proposed Terra facsimile review protocol, assignments and TEI evidence contract.
 
@@ -335,15 +332,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 113
+## Archive: full entries of sessions 69 to 114
 
-The full entries of sessions 69 to 113, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 114, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 114: calibrate Terra against fixed image excerpts
+
+**Occasion** The operator commissioned experiments before scaling the image review.
+
+**Goal** Measure selected text differences, layout order and a change in the context supplied to the model.
+
+**Course** Collected three source-only readings on eight scans and a baseline-visible reading on four. Compared aligned text excerpts, used the existing layout scorer for a known Hersch case, and repeated the calculation. See [Terra calibration](evidence/terra-wave-2026-11-28/calibration.md).
+
+**Status** The report was reproduced byte for byte. A handwriting excerpt remains unscorable against the preliminary reference. The wave proposal remains pending the remaining calibration and the independent evaluation reference.
+
+**Next steps**
+
+1. Expand the comparison across unexposed documents, handwriting and Hersch layout types B and C.
+2. Freeze independent reference regions and validate the conversion of result records before larger returns.
 
 ### 2026-11-28 Session 113: plan the Terra facsimile review wave
 
