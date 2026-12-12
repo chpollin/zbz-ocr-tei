@@ -84,6 +84,20 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-12-12 Session 121: verify image links and reference extraction
+
+**Occasion** The SIDE pilot compares base TEI across projects.
+
+**Goal** Test whether validation and reference scores detect incorrect page links.
+
+**Course** Compared the scans and links in 110 and 130 and repeated the comparison for reference 1520 after a temporary markup repair. See [the checks](verification.md#image-binding-and-reference-scope-on-12-december-2026).
+
+**Decisions** Keep experimental copies outside the delivery.
+
+**Status** The four page corrections preserve the text. Document 10 remains a candidate after inspection of the openings of scans 6 and 35.
+
+**Next steps** Verify the zone links and review reference 1520 before changing the benchmark.
+
 ### 2026-12-12 Session 120: distinguish marks and review candidates in E111
 
 **Occasion** The SIDE manuscript uses the aggregate in session 95.
@@ -135,25 +149,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 1. Resolve the scope of the provisional regions and record independent reference readings.
 2. Freeze a C document without documented prior use and check its eligibility before comparison.
 
-### 2026-11-28 Session 116: reconcile the Terra record before publication
-
-**Occasion** The operator requested curation and publication of the project changes.
-
-**Goal** Reconcile the protocol and reported findings with the implementation and local evidence.
-
-**Course** Checked calibration counts, the candidate manifest and both scoped returns. Updated the protocol for the implemented intake, distinguished matching scan IDs from historical image identity, and identified the paired and diagnostic reading guides as local paths.
-
-**Status** The frozen B/C files remain candidates for the independent comparison. The public record contains the code and documentation of the checks.
-
-**Next steps** Confirm the reference scopes independently before scoring a prospective evaluation.
-
-## Compact Archive (Sessions 1 to 115)
+## Compact Archive (Sessions 1 to 116)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
 
+- Session 116, 2026-11-28. Reconciled Terra calibration and return records and documented the limits of scan identifiers.
 - Session 115, 2026-11-28. Extended Terra calibration over 32 additional scans with an eight-scan source check and tested returns on Hersch 1060/8 and SZD 143/161. Independent evaluation labels remained open.
 - Session 114, 2026-11-28. Calibrated Terra on fixed image excerpts and reproduced the paired measures.
 
@@ -332,15 +335,27 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 115
+## Archive: full entries of sessions 69 to 116
 
-The full entries of sessions 69 to 115, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 116, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 116: reconcile the Terra record before publication
+
+**Occasion** The operator requested curation and publication of the project changes.
+
+**Goal** Reconcile the protocol and reported findings with the implementation and local evidence.
+
+**Course** Checked calibration counts, the candidate manifest and both scoped returns. Updated the protocol for the implemented intake, distinguished matching scan IDs from historical image identity, and identified the paired and diagnostic reading guides as local paths.
+
+**Status** The frozen B/C files remain candidates for the independent comparison. The public record contains the code and documentation of the checks.
+
+**Next steps** Confirm the reference scopes independently before scoring a prospective evaluation.
 
 ### 2026-11-28 Session 115: extend Terra calibration and check scoped returns
 

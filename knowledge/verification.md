@@ -1170,3 +1170,9 @@ The dated [review protocol](evidence/terra-wave-2026-11-28/protocol.md) specifie
 The [eight-scan calibration](evidence/terra-wave-2026-11-28/calibration.md) records the first aligned text and layout comparisons and their limits.
 
 The [calibration extension](evidence/terra-wave-2026-11-28/extension.md) records paired readings, B/C candidates and the two scoped return checks.
+
+### Image binding and reference scope on 12 December 2026
+
+A comparison of page openings with the scans identified four incorrect links in the local delivery. In document 110, printed pages 179 and 229 begin on scans 181 and 231. In document 130, printed pages 15 and 21 begin on scans 9 and 15. A trial correction retained the printed numbers and all text. It limited links within each affected page to the verified surface. The zone coordinates still require inspection. Both copies passed the project validator. The originals remain unchanged. The local working corpus records each displaced pointer in `hersch/revised/changes.json`.
+
+A separate check of reference 1520 found three crossed paragraph and list item end tags. The fallback in `scripts/eval/evaluate_ocr.py` extracts a different text scope. In a temporary copy, reversing those three pairs enabled strict parsing and changed the fidelity CER for this document from 2.25% to 1.62% against the same delivery. This sensitivity check leaves the reference and the published series unchanged. Report the extraction path alongside any comparison using this document.
