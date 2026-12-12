@@ -14,7 +14,7 @@ status: active
 language: en
 version: 1.0
 created: 2026-01-29
-updated: 2026-11-29
+updated: 2026-12-12
 authors: [Christopher Pollin]
 related: [decisions, index]
 ---
@@ -84,6 +84,20 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
+### 2026-12-12 Session 120: distinguish marks and review candidates in E111
+
+**Occasion** The SIDE manuscript uses the aggregate in session 95.
+
+**Goal** Identify what the change in the count measures.
+
+**Course** Compared the entity overview and XML previews in `71e91f90` and `f8f6cacb`. The [E111 comparison](verification.md#e111-comparison-of-12-december-2026) records the replacement in document 380 and the distinct outcomes for newly matched entries.
+
+**Decisions** No new editorial decision.
+
+**Status** The net increase comprises 42 automatic marks and 11 review candidates. The comparison establishes no accuracy estimate.
+
+**Next steps** Distinguish the two categories when reporting the result.
+
 ### 2026-11-29 Session 119: repair the facsimile alignment in Hersch 2820
 
 **Occasion** SIDE reconciliation found a schemavalid delivery that referred outside its facsimile.
@@ -133,28 +147,14 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 **Next steps** Confirm the reference scopes independently before scoring a prospective evaluation.
 
-### 2026-11-28 Session 115: extend Terra calibration and check scoped returns
-
-**Occasion** The operator requested the next calibration, source freeze and conversion checks.
-
-**Goal** Bind parallel responses, candidate reference regions and case-level return checks to identified scans.
-
-**Course** Validated two source-only readings over 32 additional scans, added an eight-scan source check and compared selected new SZD readings with the frozen human-confirmed text. Bound the Hersch B/C candidate selection and tested scoped return on Hersch 1060/8 and SZD 143/161. See [calibration extension](evidence/terra-wave-2026-11-28/extension.md).
-
-**Status** Scan intake and replay checks passed. The interpretable results cover selected text regions and layout descriptions. Independent evaluation labels and an unexposed C document remain open.
-
-**Next steps**
-
-1. Fix common region scope for the prospective Hersch B/C comparison and confirm the reference independently.
-2. Use the validated intake and staged return with further reviewed corrections.
-
-## Compact Archive (Sessions 1 to 114)
+## Compact Archive (Sessions 1 to 115)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
 ### November 2026: SIDE comparison
 
+- Session 115, 2026-11-28. Extended Terra calibration over 32 additional scans with an eight-scan source check and tested returns on Hersch 1060/8 and SZD 143/161. Independent evaluation labels remained open.
 - Session 114, 2026-11-28. Calibrated Terra on fixed image excerpts and reproduced the paired measures.
 
 - Session 113, 2026-11-28. Recorded the proposed Terra facsimile review protocol, assignments and TEI evidence contract.
@@ -332,15 +332,30 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 114
+## Archive: full entries of sessions 69 to 115
 
-The full entries of sessions 69 to 114, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 115, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-11-28 Session 115: extend Terra calibration and check scoped returns
+
+**Occasion** The operator requested the next calibration, source freeze and conversion checks.
+
+**Goal** Bind parallel responses, candidate reference regions and case-level return checks to identified scans.
+
+**Course** Validated two source-only readings over 32 additional scans, added an eight-scan source check and compared selected new SZD readings with the frozen human-confirmed text. Bound the Hersch B/C candidate selection and tested scoped return on Hersch 1060/8 and SZD 143/161. See [calibration extension](evidence/terra-wave-2026-11-28/extension.md).
+
+**Status** Scan intake and replay checks passed. The interpretable results cover selected text regions and layout descriptions. Independent evaluation labels and an unexposed C document remain open.
+
+**Next steps**
+
+1. Fix common region scope for the prospective Hersch B/C comparison and confirm the reference independently.
+2. Use the validated intake and staged return with further reviewed corrections.
 
 ### 2026-11-28 Session 114: calibrate Terra against fixed image excerpts
 

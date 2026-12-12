@@ -14,7 +14,7 @@ status: complete
 language: en
 version: 1.0
 created: 2026-08-21
-updated: 2026-11-28
+updated: 2026-12-12
 scope: [empirical-claims]
 verdict-vocabulary: see section Verdict vocabulary
 authors: [Christopher Pollin]
@@ -1078,6 +1078,14 @@ paths are operator-gated steps outside this wave.
 The verdict files are the mention verdict store of the hunt. Confirmed-correct verdicts
 stay there, joined to the ranking by `case_id`, and carry the checked state of a mark
 into the next snapshot, so a rerun re-adjudicates only what the scan actually changed.
+
+## E111 comparison of 12 December 2026
+
+The 53 additional marks reported in [E111](decisions.md) measure a net change across two categories. In `docs/data/entity_overview.json` between `71e91f90` and `f8f6cacb`, automatic marks rose from 3,855 to 3,897 and review candidates from 6,039 to 6,050. The generator at that revision, `scripts/edition/generate_entity_overview.py`, assigns the latter to the worklist. Of the five authority entries with their first hits, two (4001515-4 and 4382025-6) gained only review candidates.
+
+Compare the 37 changed `docs/data/pages/*/*_entity_p*.xml` previews as parsed XML. Their text content is identical across the two versions. Counting occurrences by file, element, authority reference and enclosed text gives 43 new work annotations and one fewer person annotation. On page 2 of document 380, the new work span (GND 1394029357) includes a name formerly tagged as a person (GND 118556851). On page 5 of document 1620, the typographic apostrophe survives inside the new work span (GND 1389909646).
+
+The difference measures the output of the matcher. Whether a name inside a title also warrants an independent index entry is an editorial question. The regression check in E110 tests the earlier verdicts within its scope. It cannot certify the new matches.
 
 ## Prospective paired comparison for SIDE
 
