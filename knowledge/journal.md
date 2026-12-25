@@ -14,7 +14,7 @@ status: active
 language: en
 version: 1.0
 created: 2026-01-29
-updated: 2026-12-12
+updated: 2026-12-25
 authors: [Christopher Pollin]
 related: [decisions, index]
 ---
@@ -84,78 +84,34 @@ Archive section; sessions 1 to 68 remain in that section as they are.
 
 ## Entries
 
-### 2026-12-12 Session 121: verify image links and reference extraction
+### 2026-12-25 Session 122: write epics and user stories for researchers and editors
 
-**Occasion** The SIDE pilot compares base TEI across projects.
+**Occasion** The operator commissioned stories that start from scholarly questions.
 
-**Goal** Test whether validation and reference scores detect incorrect page links.
+**Goal** State what researchers and editors need from the texts and what of it is met today.
 
-**Course** Compared the scans and links in 110 and 130 and repeated the comparison for reference 1520 after a temporary markup repair. See [the checks](verification.md#image-binding-and-reference-scope-on-12-december-2026).
+**Course** Read the knowledge base and the viewer code. Wrote three epics with stories US-01 to US-07 in the [specification](specification.md#epics-and-user-stories). US-01 is the correction-evidence story of session 111. Epics A to E moved unchanged into the section [Work packages](specification.md#work-packages).
 
-**Decisions** Keep experimental copies outside the delivery.
+**Decisions** The labels Epic A to Epic E stay, because project.md refers to them; renaming them was rejected. No register entry.
 
-**Status** The four page corrections preserve the text. Document 10 remains a candidate after inspection of the openings of scans 6 and 35.
-
-**Next steps** Verify the zone links and review reference 1520 before changing the benchmark.
-
-### 2026-12-12 Session 120: distinguish marks and review candidates in E111
-
-**Occasion** The SIDE manuscript uses the aggregate in session 95.
-
-**Goal** Identify what the change in the count measures.
-
-**Course** Compared the entity overview and XML previews in `71e91f90` and `f8f6cacb`. The [E111 comparison](verification.md#e111-comparison-of-12-december-2026) records the replacement in document 380 and the distinct outcomes for newly matched entries.
-
-**Decisions** No new editorial decision.
-
-**Status** The net increase comprises 42 automatic marks and 11 review candidates. The comparison establishes no accuracy estimate.
-
-**Next steps** Distinguish the two categories when reporting the result.
-
-### 2026-11-29 Session 119: repair the facsimile alignment in Hersch 2820
-
-**Occasion** SIDE reconciliation found a schemavalid delivery that referred outside its facsimile.
-
-**Goal** Verify the affected rectangles on scan 5 and carry their correction into the delivery and mirror.
-
-**Course** Matched the title and the four body paragraphs to the image, repaired two percentage boxes in the Gemini layout and regenerated the document mirror. See the [dated case record](evidence/hersch-2820-5-facsimile-2026-11-29.md).
-
-**Status** The five references resolve inside the scan. The corrected delivery passed the project schema. The repair changes geometry only.
-
-### 2026-11-29 Session 118: run the first joint facsimile review
-
-**Occasion** The operator requested a bounded review round with flagged scans, controls and traceable TEI candidates.
-
-**Goal** Check the same physical scans in the image, OCR or HTR, layout and TEI, and stage the supported corrections.
-
-**Course** Froze four scans per project before inspection and obtained a separate image-only reading. Compared the saved outputs, corrected three Hersch scans in isolated working copies and exercised two SZD staged returns. See the [dated evidence record](evidence/facsimile-round-2026-11-29.md).
-
-**Status** Five candidates passed schema and bounded-return checks. The first run and its replay identify identical candidate bytes. The frozen delivery files were preserved. The candidate states remain technically checked and editorially open.
-
-**Next steps** Review the staged candidates for adoption and decide the treatment of the SZD control's running head and folio.
-
-### 2026-11-28 Session 117: verify Hersch reference readiness
-
-**Occasion** The operator asked to complete the executable work for the prospective comparison.
-
-**Goal** Establish which frozen scans can proceed to reference alignment and show their missing inputs by stratum.
-
-**Course** Added the [reference readiness audit](evidence/terra-wave-2026-11-28/hersch-bc-selection.md#reference-readiness-audit). Replayed it against the frozen project files and transferred the existing image-only rectangles to a local provisional companion. Tested stale files, out-of-bounds coordinates, missing inputs and unresolved regions that still prevent pairing after a review is recorded.
-
-**Status** All thirty scan-to-file checks matched. The replay accepted fifteen provisional rectangles across six scans. The four eligible B scans still needed adopted references, and the strict C stratum had no eligible scan.
+**Status** All stories are proposals of an agent, and all are partly met according to code and documents. No researcher or editor has confirmed them. No tests were run.
 
 **Next steps**
 
-1. Resolve the scope of the provisional regions and record independent reference readings.
-2. Freeze a C document without documented prior use and check its eligibility before comparison.
+1. Put the stories to ZBZ when feedback is possible and record the occasion with each adopted story.
 
-## Compact Archive (Sessions 1 to 116)
+## Compact Archive (Sessions 1 to 121)
 
 One line per session, newest first; for the earliest sessions one line covers a range of
 several. Rationale in the [decision register](decisions.md), details in the git history.
 
-### November 2026: SIDE comparison
+### November and December 2026: SIDE comparison
 
+- Session 121, 2026-12-12. Verified image links and reference extraction. Compared scans and links in 110 and 130 and repeated the comparison for reference 1520. Four page corrections preserve the text, and document 10 remains a candidate.
+- Session 120, 2026-12-12. Distinguished marks and review candidates in E111 by comparing `71e91f90` and `f8f6cacb`. The net increase comprises 42 automatic marks and 11 review candidates and establishes no accuracy estimate.
+- Session 119, 2026-11-29. Repaired the facsimile alignment in Hersch 2820, scan 5. Five references resolve inside the scan and the delivery passed the project schema.
+- Session 118, 2026-11-29. Ran the first joint facsimile review over four frozen scans per project. Five candidates passed schema and bounded-return checks and remain editorially open.
+- Session 117, 2026-11-28. Verified Hersch reference readiness. All thirty scan-to-file checks matched, fifteen provisional rectangles across six scans were accepted, and the strict C stratum had no eligible scan.
 - Session 116, 2026-11-28. Reconciled Terra calibration and return records and documented the limits of scan identifiers.
 - Session 115, 2026-11-28. Extended Terra calibration over 32 additional scans with an eight-scan source check and tested returns on Hersch 1060/8 and SZD 143/161. Independent evaluation labels remained open.
 - Session 114, 2026-11-28. Calibrated Terra on fixed image excerpts and reproduced the paired measures.
@@ -335,15 +291,80 @@ with E66.
 - L14: A green conformity gate is only as sharp as the corpus it runs over; on the entity-free `tei_final`, "285/285 conformant" means "no violation", not "entities correctly GND-tagged". The entity rules Z1-Z4 bite only after inline-GND curation.
 - L15: Newspaper layouts fail systematically (>40 zones, OCR hallucinations); ~3 % of the corpus.
 
-## Archive: full entries of sessions 69 to 116
+## Archive: full entries of sessions 69 to 121
 
-The full entries of sessions 69 to 116, moved out of the Entries section under the five-entry
+The full entries of sessions 69 to 121, moved out of the Entries section under the five-entry
 cap and kept verbatim, newest first; the compact lines of the Compact Archive
 section above point here. Entries are never changed retroactively, so corrections are written
 as new entries and reference the entry they correct. Links inside the entries name the
 documents that carried the subject at the time; where those documents were dissolved in the
 knowledge-base recut of 2026-08 (E124) the link points at the carrier that holds the subject
 today.
+
+### 2026-12-12 Session 121: verify image links and reference extraction
+
+**Occasion** The SIDE pilot compares base TEI across projects.
+
+**Goal** Test whether validation and reference scores detect incorrect page links.
+
+**Course** Compared the scans and links in 110 and 130 and repeated the comparison for reference 1520 after a temporary markup repair. See [the checks](verification.md#image-binding-and-reference-scope-on-12-december-2026).
+
+**Decisions** Keep experimental copies outside the delivery.
+
+**Status** The four page corrections preserve the text. Document 10 remains a candidate after inspection of the openings of scans 6 and 35.
+
+**Next steps** Verify the zone links and review reference 1520 before changing the benchmark.
+
+### 2026-12-12 Session 120: distinguish marks and review candidates in E111
+
+**Occasion** The SIDE manuscript uses the aggregate in session 95.
+
+**Goal** Identify what the change in the count measures.
+
+**Course** Compared the entity overview and XML previews in `71e91f90` and `f8f6cacb`. The [E111 comparison](verification.md#e111-comparison-of-12-december-2026) records the replacement in document 380 and the distinct outcomes for newly matched entries.
+
+**Decisions** No new editorial decision.
+
+**Status** The net increase comprises 42 automatic marks and 11 review candidates. The comparison establishes no accuracy estimate.
+
+**Next steps** Distinguish the two categories when reporting the result.
+
+### 2026-11-29 Session 119: repair the facsimile alignment in Hersch 2820
+
+**Occasion** SIDE reconciliation found a schemavalid delivery that referred outside its facsimile.
+
+**Goal** Verify the affected rectangles on scan 5 and carry their correction into the delivery and mirror.
+
+**Course** Matched the title and the four body paragraphs to the image, repaired two percentage boxes in the Gemini layout and regenerated the document mirror. See the [dated case record](evidence/hersch-2820-5-facsimile-2026-11-29.md).
+
+**Status** The five references resolve inside the scan. The corrected delivery passed the project schema. The repair changes geometry only.
+
+### 2026-11-29 Session 118: run the first joint facsimile review
+
+**Occasion** The operator requested a bounded review round with flagged scans, controls and traceable TEI candidates.
+
+**Goal** Check the same physical scans in the image, OCR or HTR, layout and TEI, and stage the supported corrections.
+
+**Course** Froze four scans per project before inspection and obtained a separate image-only reading. Compared the saved outputs, corrected three Hersch scans in isolated working copies and exercised two SZD staged returns. See the [dated evidence record](evidence/facsimile-round-2026-11-29.md).
+
+**Status** Five candidates passed schema and bounded-return checks. The first run and its replay identify identical candidate bytes. The frozen delivery files were preserved. The candidate states remain technically checked and editorially open.
+
+**Next steps** Review the staged candidates for adoption and decide the treatment of the SZD control's running head and folio.
+
+### 2026-11-28 Session 117: verify Hersch reference readiness
+
+**Occasion** The operator asked to complete the executable work for the prospective comparison.
+
+**Goal** Establish which frozen scans can proceed to reference alignment and show their missing inputs by stratum.
+
+**Course** Added the [reference readiness audit](evidence/terra-wave-2026-11-28/hersch-bc-selection.md#reference-readiness-audit). Replayed it against the frozen project files and transferred the existing image-only rectangles to a local provisional companion. Tested stale files, out-of-bounds coordinates, missing inputs and unresolved regions that still prevent pairing after a review is recorded.
+
+**Status** All thirty scan-to-file checks matched. The replay accepted fifteen provisional rectangles across six scans. The four eligible B scans still needed adopted references, and the strict C stratum had no eligible scan.
+
+**Next steps**
+
+1. Resolve the scope of the provisional regions and record independent reference readings.
+2. Freeze a C document without documented prior use and check its eligibility before comparison.
 
 ### 2026-11-28 Session 116: reconcile the Terra record before publication
 

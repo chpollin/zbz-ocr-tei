@@ -14,7 +14,7 @@ status: complete
 language: en
 version: 1.0
 created: 2026-07-07
-updated: 2026-11-28
+updated: 2026-12-25
 authors: [Christopher Pollin]
 related: [project, tei-mapping, pipeline, workflow, verification, decisions]
 ---
@@ -187,6 +187,205 @@ of defect it deliberately leaves uncovered, is described in
 
 ## Epics and user stories
 
+An agent wrote these stories, US-01 on 2026-11-28 and the others on 2026-12-25. They rest
+on the commission in [project.md](project.md), the known problem cases and curation rules of
+this repository, and the open points in [decisions.md](decisions.md), plan section. Neither
+the ZBZ project team nor another researcher has stated or confirmed one of them.
+[decisions.md](decisions.md), plan section, records that feedback from ZBZ is unavailable in
+this project phase, so the occasion for an adoption is open.
+
+"Today" was read from code and documents on 2026-12-25 without running tests or the viewer.
+The work packages of the project, which stood here as epics A to E, follow in
+[Work packages](#work-packages).
+
+Edition researcher. Reads the writings of Jeanne Hersch as sources, quotes them and asks whom
+and what they discuss. Knows that a transcription can differ from the print and needs to see
+where. The repository serves this person indirectly, since the public edition is built at
+ZBZ. Evidence: US-01, "Subject" and "Limits" in [project.md](project.md), data section.
+
+Editor at ZBZ. Prepares the edition from the delivered TEI, knows the editorial guidelines
+and decides at the facsimile what the page says. Evidence: "Delimitations" and
+"Responsibilities" in [project.md](project.md), "The Viewer" in [workflow.md](workflow.md).
+
+### Can this passage be relied on?
+
+The delivered text comes from machine recognition, layout analysis and later corrections. Its
+verification against the page is a task of ZBZ and is recorded for each document.
+
+#### Proposed story for correction evidence
+
+ID: US-01
+
+*As an edition researcher, I want to open a changed passage at its physical scan and see the input, proposed change, review and version of the edition that contains it, so that I can assess the passage and cite the corresponding version.*
+
+Acceptance criterion: The acceptance example starts from the delivered TEI anchor and resolves to the identified scan or region. It exposes the input and output hashes, the script and its revision or the model deployment and run settings, the selected text, the review evidence and the actor responsible for the decision. The record shows whether the candidate was incorporated, held or rejected. A schema check, an agent's reading and an editorial decision appear as separate events. When evidence is missing or readings conflict, the example shows that status and any available alternatives.
+
+For an evaluation of correction quality, compare outputs on the same scans and the same transcribed regions against a reference prepared before viewing those outputs. Freeze input and reference versions, record prior document exposure, and show uncertainty in the reference readings. Report improvements, unchanged passages, regressions and omissions by document alongside any aggregate. See [the dated evidence and cases](verification.md#scan-linked-correction-evidence-28-november-2026).
+
+Status: proposal (agent), 2026-11-28, occasion open.
+
+Today: partly. Dated case records document this chain for single scans
+([verification.md](verification.md#scan-linked-correction-evidence-28-november-2026)). The
+viewer shows page and text side by side and the last status change of a stream
+(`docs/assets/js/viewer-status.js`). The editing log per object and its display in the viewer
+are open milestones of phase B in [decisions.md](decisions.md), plan section.
+
+Derivation:
+
+- journal, session 111
+- phase B in [decisions.md](decisions.md), plan section
+
+#### US-02 How far a text has been checked
+
+*As an edition researcher, I want to know before quoting whether someone has read this text
+against the page and which errors I have to expect, so that I can decide where I must consult
+the scan myself.*
+
+Acceptance criterion: For a chosen text the researcher states whether a person has checked
+its transcription, who recorded this and when, and whether a measured error rate exists for
+this text or only for the reference documents.
+
+Status: proposal (agent), 2026-12-25, occasion open.
+
+Today: partly. The corpus overview shows the status of recognition, layout and TEI for each
+document (`docs/assets/js/catalog.js`), and the viewer adds initials and time of the last
+change (`docs/assets/js/viewer-status.js`). The status covers a whole document, so it does not
+say which pages of a long text were read. Error rates exist for the reference documents on
+the method page and are not shown at the text.
+
+Derivation:
+
+- R-STATUS
+- "Quality measurement" above
+
+### What does the printed page say, and in which order?
+
+Columns, interviews and footnotes carry meaning that a line-by-line transcription loses.
+
+#### US-03 The order of a two-column page
+
+*As an editor at ZBZ, I want to see at the facsimile where the text of a page jumps between
+columns and put it in the order of the print, so that the argument can be followed and quoted
+as it was published.*
+
+Acceptance criterion: The editor finds the suspect pages of a document, corrects one at the
+facsimile and reads the corrected text in the order of the printed columns, with wording
+unchanged.
+
+Status: proposal (agent), 2026-12-25, occasion open.
+
+Today: partly. The layout editor changes the order of regions beside the facsimile
+(`docs/assets/js/layout-editor.js`). The viewer does not show which pages warning W19 flags,
+and the corrected order reaches the TEI only through commands run by hand
+([workflow.md](workflow.md), round-trip section).
+
+Derivation:
+
+- R-READING-ORDER, E99
+- work packages B and C
+
+#### US-04 Who speaks in an interview
+
+*As an editor at ZBZ, I want to assign each contribution in an interview to its speaker, so
+that nobody quotes the interviewer's words as Hersch's.*
+
+Acceptance criterion: In a chosen interview every contribution names its speaker or is marked
+as undecided, and the editor has checked each assignment at the facsimile.
+
+Status: proposal (agent), 2026-12-25, occasion open.
+
+Today: partly. Empty speaker slots are reported by warning W17 on the command line. In the
+viewer the editor can fill them in the XML of the document, without a list of the open places
+(`docs/assets/js/transcription-editor.js`).
+
+Derivation:
+
+- W17 in the validation rule catalog above
+- work package B
+
+#### US-05 A record of what was read
+
+*As an editor at ZBZ, I want to record which pages I have read against the facsimile, so that
+a colleague continues where I stopped and nobody takes unread pages for checked ones.*
+
+Acceptance criterion: A second editor opens the document and names the checked and the
+unchecked pages and the person who checked them.
+
+Status: proposal (agent), 2026-12-25, occasion open.
+
+Today: partly. Initials, time and status are recorded for each stream of a document
+(`docs/assets/js/viewer-status.js`). There is no record per page. A page strip with status
+markers is noted as an idea in [decisions.md](decisions.md), plan section.
+
+Derivation:
+
+- R-STATUS
+- work package B
+
+### Whom and what does Hersch discuss?
+
+The writings name persons, organisations and works, often by surname or short title only. A
+wrong identification would place a person in a debate they had no part in.
+
+#### US-06 Every text that mentions a person or a work
+
+*As an edition researcher, I want to find the texts in which Hersch mentions a person or a
+work and read each mention in its context, so that I can trace how she engages with them over
+the years.*
+
+Acceptance criterion: For a chosen name the researcher opens each mention at its passage,
+sees the year of the text, and knows which mentions are uncertain and that names outside the
+curated list are missing.
+
+Status: proposal (agent), 2026-12-25, occasion open.
+
+Today: partly. The entity overview lists the texts for every person, organisation and work of
+the curated list and separates marked from uncertain mentions
+(`docs/assets/js/entity-overview.js`). Its links name only the document, so the
+passage has to be looked for, and the list of texts under a name shows no year. The marks exist in a
+preview and not in the delivered TEI.
+
+Derivation:
+
+- R-ENTITY
+- "The Viewer", entity layer, in [workflow.md](workflow.md)
+
+#### US-07 An uncertain identification
+
+*As an editor at ZBZ, I want to decide at the page which bearer of a name is meant or leave
+the question open, so that the edition identifies only persons for whom the text gives
+grounds.*
+
+Acceptance criterion: At an uncertain mention the editor sees the possible persons and the
+reason for the doubt, records a decision or its absence, and finds it again on the next
+visit.
+
+Status: proposal (agent), 2026-12-25, occasion open.
+
+Today: partly. The viewer names the possible bearers and the reason for the doubt
+(`docs/assets/js/viewer-entities.js`). A decision cannot be recorded there. The channel for it
+is an open operator question in [decisions.md](decisions.md), plan section.
+
+Derivation:
+
+- R-ENTITY
+- work package D
+
+### What the epics leave out
+
+A full-text search over all writings does not exist, since the corpus overview searches
+identifiers, titles, authors and descriptions. No document of this repository records a need
+for it, and the public edition belongs to ZBZ. It therefore stands here as an observation and
+not as a story.
+
+## Work packages
+
+The following packages structured this section before 2026-12-25 under the name of epics. They
+keep their labels and wording, because [project.md](project.md) refers to Epic D. They
+describe delivery, curation and measurement as work of the project. B and C overlap in the
+W19 worklist. B names it among the tasks in the viewer, and C holds the binding procedure for
+it.
+
 - Epic A, delivery, is done. As ZBZ, I receive schema-valid TEI plus OCR, layout, and
   PAGE-XML for every delivered PDF, so edition work starts from data instead of scans.
   Content verification is tracked per stream under R-STATUS and is ZBZ's task.
@@ -207,14 +406,6 @@ of defect it deliberately leaves uncovered, is described in
 - Epic E, measurement. As the project lead, I can cite the fidelity CER with a variance
   band, the run-to-run stability of the pipeline being measured (E100), and reproduce
   every published figure from a command.
-
-### Proposed story for correction evidence
-
-As an edition researcher, I want to open a changed passage at its physical scan and see the input, proposed change, review and version of the edition that contains it, so that I can assess the passage and cite the corresponding version.
-
-The acceptance example starts from the delivered TEI anchor and resolves to the identified scan or region. It exposes the input and output hashes, the script and its revision or the model deployment and run settings, the selected text, the review evidence and the actor responsible for the decision. The record shows whether the candidate was incorporated, held or rejected. A schema check, an agent's reading and an editorial decision appear as separate events. When evidence is missing or readings conflict, the example shows that status and any available alternatives.
-
-For an evaluation of correction quality, compare outputs on the same scans and the same transcribed regions against a reference prepared before viewing those outputs. Freeze input and reference versions, record prior document exposure, and show uncertainty in the reference readings. Report improvements, unchanged passages, regressions and omissions by document alongside any aggregate. See [the dated evidence and cases](verification.md#scan-linked-correction-evidence-28-november-2026).
 
 ## Scope
 

@@ -14,7 +14,7 @@ status: complete
 language: en
 version: 1.0
 created: 2026-01-29
-updated: 2026-11-28
+updated: 2026-12-25
 authors: [Christopher Pollin]
 related: [project, specification, tei-mapping, pipeline, workflow, methodology, verification, decisions, journal]
 ---
@@ -31,7 +31,7 @@ reference is [CLAUDE.md](../CLAUDE.md) in the repository root.
 | Document | Answers | Functions carried (templates) |
 |---|---|---|
 | [project.md](project.md) | What is the project, what material does it work on, and what are the contracts at its borders? Commission, context, standards, scope of functions, delimitations; the corpus funnel (generator-bound), genres and languages, document types A to D, the pilot sample, the delivery structure under `data/`, the entity input data, the reference corpus with its phenomenon map and exception catalog, known problem cases; the integration with ZBZ, Transkribus and teiCrafter (data flow, exchange formats, responsibilities, acceptance criteria, open points) | Charter (Vorlage Projekt-Wissensdokument 0.2); Data (Vorlage Datengrundlage 0.2); Integration (Vorlage Integration 0.1) |
-| [specification.md](specification.md) | What must the system do and how is it checked? Sources of authority, system requirements, quality measurement, validation rule catalog (R/W/Z), gates, epics and user stories, scope | Specification (Vorlage Specification 0.3) |
+| [specification.md](specification.md) | What must the system do and how is it checked? Sources of authority, system requirements, quality measurement, validation rule catalog (R/W/Z), gates, epics and user stories, work packages, scope | Specification (Vorlage Specification 0.3) |
 | [tei-mapping.md](tei-mapping.md) | How is the delivered TEI encoded? The markup rulebook (structure, character normalization, page structure, highlighting, special structures, figures, omissions, revisionDesc, element inventory, facsimile binding) and the entity target model (ref pattern, role-based `@resp` provenance, matcher-rule `@source`, three tiers and anchor rule, derived forms, precision guards, marking policy), header and schema declarations, conventions for the whole project | Domain Knowledge, markup rulebook (Vorlage Domänenwissen 0.2) |
 | [pipeline.md](pipeline.md) | How is it built and run? Stages PDF to TEI, engines, the TEI mapping stage, the entity preview stage with its instruments, ZBZ structural tags, model APIs and credentials, CI, production fork, local development, viewer deployment with the online demo, third-party-free delivery | Architecture, stages (Vorlage Architecture 0.3); Infrastructure (Vorlage Architecture 0.3) |
 | [workflow.md](workflow.md) | How does the data flow end to end and how does a curator work? Data flow diagram, data formats per stage, the viewer (pages and modes, architecture, layout editor, transcription editor, blank pages, workflow status per stream, entity layer), persistence (read path, save mechanism, round trip), provenance as built, the Hersch design system (stance, system, interaction patterns, visualization logic, action-layer coupling) | Architecture, data flow and viewer (Vorlage Architecture 0.3); Design (Vorlage Design 0.2) |
